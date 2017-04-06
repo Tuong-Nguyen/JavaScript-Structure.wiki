@@ -3,5 +3,7 @@ Welcome to the JavaScript-Structure wiki!
 This is a start up for a JavaScript project.
 
 1- IDE: WebStorm + [EditorConfig](https://github.com/Tuong-Nguyen/JavaScript-Structure/wiki/EditorConfig---IDE-Coding-style)  
-2- Package manager: npm - bower - ...
-npm
+2- Package manager: npm - bower - ...  
+npm  
+[Node security platform](https://nodesecurity.io/): Check for security vulnerable in packages  
+`nsp check`
