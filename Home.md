@@ -11,4 +11,4 @@ npm
 express  
 [Sharing Work-In-Progress](https://github.com/Tuong-Nguyen/JavaScript-Structure/wiki/Sharing-Work-In-Progress)  
 4- Automation: grunt - gulp - npm  
-[npm](https://github.com/Tuong-Nguyen/JavaScript-Structure/wiki/npm-script)
+[npm script](https://github.com/Tuong-Nguyen/JavaScript-Structure/wiki/npm-script)
