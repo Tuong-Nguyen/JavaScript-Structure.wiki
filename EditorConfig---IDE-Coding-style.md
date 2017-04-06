@@ -2,7 +2,7 @@ EditorConfig helps us to configure coding style which is applied automatically b
 
 [EditorConfig plugin for IDE](http://editorconfig.org/#download)
 
-**Javascript editor config used in this project:**
+**Javascript editor config used in this project (.editorconfig file):**
 
 ```
 # EditorConfig is awesome: http://EditorConfig.org
