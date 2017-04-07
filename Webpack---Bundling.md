@@ -7,7 +7,7 @@ Arrange javascript code in module
 - ES6 Module
 
 ## Webpack
-1- Configure webpack for bundling js file, css file, ...
+1- Configure webpack for bundling js file, css file, ...  
 2- Configure webpack middleware for serving bundling files
 
 ## Other references
