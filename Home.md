@@ -11,5 +11,11 @@ npm
 express  
 [Sharing Work-In-Progress](https://github.com/Tuong-Nguyen/JavaScript-Structure/wiki/Sharing-Work-In-Progress)  
 4- Automation: grunt - gulp - npm  
-[npm script](https://github.com/Tuong-Nguyen/JavaScript-Structure/wiki/npm-script)
+[npm script](https://github.com/Tuong-Nguyen/JavaScript-Structure/wiki/npm-script)  
 5- Transpiling: Babel - TypeScript
+
+## Update package to latest version
+Packages in package.json are defined with specific version. npm-check-updates is used to check if there are new version for those package and update them if required.
+
+npm-check-updates
+
