@@ -17,6 +17,7 @@ express
 ES6 modules  
 [webpack](https://github.com/Tuong-Nguyen/JavaScript-Structure/wiki/Webpack---Bundling) 
 1. Linting with [ESLint](https://github.com/Tuong-Nguyen/JavaScript-Structure/wiki/Linting---ESLint)
+1. [Unit testing](https://github.com/Tuong-Nguyen/JavaScript-Structure/wiki/Unit-Testing)
 
 ## Update package to latest version
 Packages in package.json are defined with specific version. npm-check-updates is used to check if there are new version for those package and update them if required.
