@@ -74,5 +74,9 @@ function str(stringArrays, ...values){
 str`a = ${3 + 5}`;
 ```
 
+### String Object
+- Member: startsWith - endsWith - includes - repeat - 
+- Static: fromCodePoint
+
 # Practices
 http://es6katas.org/
