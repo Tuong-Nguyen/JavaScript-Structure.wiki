@@ -3,5 +3,5 @@
 - [Babel](Babel-Transpiling)  
 - [ESLint for Linting](Linting---ESLint)  
 - [Karma](Karma)  
-- [Jasmine](Jasmine)
+- [Jasmine](Unit-Test-with-Jasmine)
 
