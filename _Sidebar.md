@@ -1,1 +1,2 @@
-[Environment-Setup](Environment-Setup)
+- [Environment-Setup](Environment-Setup)
+- [JavaScript ES6](JavaScript-ES6)
