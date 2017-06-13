@@ -19,6 +19,8 @@ We can use new features:
 }
 ```
 
+### Webstorm
+- File watcher: File > Settings > Tools > File Watchers: Add Babel
 
 ### Others
 
