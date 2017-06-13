@@ -76,7 +76,48 @@ str`a = ${3 + 5}`;
 
 ### String Object
 - Member: startsWith - endsWith - includes - repeat - 
-- Static: fromCodePoint
+- Static: String.fromCodePoint
 
+### Number Object
+Number.EPSILON
+Number.MAX_SAFE_INTERGER
+Number.MIN_SAFE_INTERGER
+
+Number.isNan vs. isNan
+Number.isFinite
+Number.isNumber
+
+### Array Object
+- Array.of: create array from elements
+- Array.from: create an array from an arraylike object
+
+- find(callback), findIndex
+- copyWithin(to, from)
+
+### Object literal
+
+```javascript
+
+let x = 2;
+let y = 'test';
+let myObj = {
+   // Define properties
+   x, y
+
+   // define method
+   someMethod(aParam) {
+      console.log(aParam);
+   }
+   
+   // computed propety
+   [x + y]: "some value";
+};
+
+- Object.assign: copy properties from objects to target object
+
+```
+
+
+Number.isSafeInteger
 # Practices
 http://es6katas.org/
