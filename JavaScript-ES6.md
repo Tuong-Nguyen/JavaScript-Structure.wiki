@@ -86,6 +86,7 @@ Number.MIN_SAFE_INTERGER
 Number.isNan vs. isNan
 Number.isFinite
 Number.isNumber
+Number.isSafeInteger
 
 ### Array Object
 - Array.of: create array from elements
@@ -117,7 +118,38 @@ let myObj = {
 
 ```
 
+### Set
+Collection of unique elements  
+- size
+- add: add new elements
+- delete(element)
+- clear: remove all elements
+- has: check if element is in the set
+- foreach(callback)
 
-Number.isSafeInteger
+### Map
+(Key,Value) collection
+- set: add new (key,value)
+- get
+- has
+
+### WeakSet - WeakMap
+
+## Iterator
+- done: complete or not
+- value
+- next()
+
+set.entries()
+set.values()
+
+## for of Loop
+loop in iterators
+```javascript
+for (let val of ['a', 'b', 'c']) {
+   consle.log(val);
+}
+
+
 # Practices
 http://es6katas.org/
