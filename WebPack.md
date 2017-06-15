@@ -34,5 +34,8 @@ extract-text-webpack-plugin
 autoprefixer-loader
 
 
-Import a module
+Import a module  
 const sum = require('./sum');
+import {} from './sum';
+module.export = sum
+export default sum
