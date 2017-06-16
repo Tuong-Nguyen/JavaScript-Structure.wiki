@@ -149,6 +149,7 @@ loop in iterators
 for (let val of ['a', 'b', 'c']) {
    consle.log(val);
 }
+```
 
 ## Modules
 - default export is flavored.
@@ -173,5 +174,12 @@ import * as mylib from 'src/mylib';
 import 'src/mylib';
 ```
 
+```javascript
+export * from 'src/other_module';
+
+export { foo, bar } from 'src/other_module';
+
+export { foo as myFoo, bar } from 'src/other_module';
+```
 # Practices
 http://es6katas.org/
