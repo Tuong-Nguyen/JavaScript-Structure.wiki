@@ -150,6 +150,28 @@ for (let val of ['a', 'b', 'c']) {
    consle.log(val);
 }
 
+## Modules
+- default export is flavored.
+- static module structure.
+- support async/sync loading.
+- support cycling dependencies.
+
+```javascript
+// Default export and named exports
+import theDefault, {name1, name2} from '/src/mylib';
+import theDefault from '/src/mylib';
+import {name1, name2} from '/src/mylib';
+
+// Renaming: import name1 to myName1
+import {name1 as myName1, name2} from '/src/mylib';
+
+// Importing the module as an object
+// (with one property per named export)
+import * as mylib from 'src/mylib';
+
+// Only load the module, do not import anything
+import 'src/mylib';
+```
 
 # Practices
 http://es6katas.org/
