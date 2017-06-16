@@ -181,5 +181,18 @@ export { foo, bar } from 'src/other_module';
 
 export { foo as myFoo, bar } from 'src/other_module';
 ```
+
+* Programmatic Loading API:
+
+```javascript
+System.import('some_module')
+   .then(some_module => {
+   ...
+   })
+   .catch(error => {
+   ...
+   });
+```
+
 # Practices
 http://es6katas.org/
