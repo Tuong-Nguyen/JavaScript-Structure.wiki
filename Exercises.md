@@ -2,11 +2,8 @@ Implement Classes and Unit Tests for FleetDataService:
 
 ![Vehicle-DataService](images/Vehicle-DataService.PNG)
 
-### Sample data
+### Sample JSON data
 ```javascript
-/**
- * Created by nctuong on 6/20/2017.
- */
 const data = [
   {
     license: 'QRS678',
