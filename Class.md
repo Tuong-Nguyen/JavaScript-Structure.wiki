@@ -21,6 +21,11 @@ Console.log(drone.id, drone.name);
 Console.log(drone['id'], drone['name']);
 ```
 ## Method
+```javascript
+fly(){
+ return `Drone ${this.id} is flying`;
+}
+```
 ## Property
 Getter and Setter
 ```javascript
