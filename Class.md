@@ -39,7 +39,8 @@ class Drone{
   }
 }
 ```
-
+- _id is considered as private.
+- id property has getter and setter.
 ## Static method
 
 ```javascript
