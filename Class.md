@@ -24,6 +24,13 @@ Console.log(drone['id'], drone['name']);
 ## Property
 Getter and Setter
 ## Static method
+
+```javascript
+static getCompany(){
+    return 'ABC company';
+}
+```
+
 ## Static property
 ```javascript
 export default class Drone{
