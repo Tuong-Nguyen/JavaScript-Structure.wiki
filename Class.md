@@ -23,6 +23,23 @@ Console.log(drone['id'], drone['name']);
 ## Method
 ## Property
 Getter and Setter
+```javascript
+class Drone{
+  constructor(id, name){
+    this._id = id;
+    this.name = name;
+  }
+  
+  get id(){
+    return this._id;
+  }
+  
+  set id(value){
+    this._id = value;
+  }
+}
+```
+
 ## Static method
 
 ```javascript
