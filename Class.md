@@ -25,3 +25,13 @@ Console.log(drone['id'], drone['name']);
 Getter and Setter
 ## Static method
 ## Static property
+```javascript
+export default class Drone{
+  constructor(id, name){
+    this.id = id;
+    this.name = name;
+  }
+}
+// Static property
+Drone.maxHeight = 100;
+```
