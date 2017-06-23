@@ -35,7 +35,7 @@ React.createElement(
 const title = React.createElement(
     'h1',
     {id: 'title', className: 'header'},
-    'Hello World');
+    'Hello World!');
 ```
 * Render element to DOM
 ```javascript
@@ -44,6 +44,10 @@ const title = React.createElement(
 **EX:**
 ```javascript
  ReactDOM.render(
-     title, document.getElementById('react-container')
+     <h1 id='title' className='header'>
+         Hello World!
+     </h1>,
+     document.getElementById('react-container')
  );
 ```
+> Note: Above example JSX, **JSX = javascript + xml**
