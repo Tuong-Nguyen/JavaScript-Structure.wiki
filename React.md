@@ -20,3 +20,29 @@ React renders DOM faster using DOM diffing. DOM diffing:
 * Makes only the minimal changes necessary
 * Compare javascript objects
 * Writing and reading DOM faster
+# Usage
+* Create an element
+```javascript
+React.createElement(
+    <name of element>,
+    {<element attributes>},
+    <content of element>
+);
+```
+**EX:**
+```javascript
+const title = React.createElement(
+    'h1',
+    {id: 'title', className: 'header'},
+    'Hello World');
+```
+* Render element to DOM
+```javascript
+ ReactDOM.render(<name of element to render>, <where to render>);
+```
+**EX:**
+```javascript
+ ReactDOM.render(
+     title, document.getElementById('react-container')
+ );
+```
