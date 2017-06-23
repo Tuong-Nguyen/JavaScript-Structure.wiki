@@ -23,7 +23,7 @@ React renders DOM faster using DOM diffing. DOM diffing:
 # Usage
 > Note: React scripts must be included **after** the container
 * Create an element
-```javascript
+```JSX
 React.createElement(
     <name of element>,
     {<element attributes>},
@@ -31,18 +31,18 @@ React.createElement(
 );
 ```
 **EX:**
-```javascript
+```JSX
 const title = React.createElement(
     'h1',
     {id: 'title', className: 'header'},
     'Hello World!');
 ```
 * Render element to DOM
-```javascript
+```JSX
  ReactDOM.render(<name of element to render>, <where to render>);
 ```
 **EX:**
-```javascript
+```JSX
  ReactDOM.render(
      <h1 id='title' className='header'>
          Hello World!
