@@ -6,6 +6,11 @@ https://github.com/Tuong-Nguyen/JavaScript-Structure/tree/master/ReactReduxStart
 * [Firefox React Devtool](https://addons.mozilla.org/en-US/firefox/addon/react-devtools/)
 * [Chrome Redux Devtool](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd?hl=en)
 * [Firefox Redux Devtool](https://addons.mozilla.org/en-US/firefox/addon/remotedev/)
+## Libraries
+* Install `sass-loader`
+```cmd
+npm install sass-loader node -sass --save-dev
+```
 
 # React Overview
 ## What is React?
