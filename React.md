@@ -21,6 +21,7 @@ React renders DOM faster using DOM diffing. DOM diffing:
 * Compare javascript objects
 * Writing and reading DOM faster
 # Usage
+> Note: React scripts must be included **after** the container
 * Create an element
 ```javascript
 React.createElement(
