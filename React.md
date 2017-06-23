@@ -14,3 +14,9 @@ https://github.com/Tuong-Nguyen/JavaScript-Structure/tree/master/ReactReduxStart
 * Components are reusable
 * React Native for mobile
 * [React Documents](https://facebook.github.io/react/docs/hello-world.html)
+### Efficient rendering with React
+React renders DOM faster using DOM diffing. DOM diffing:
+* Compares rendered content with the new UI changes
+* Makes only the minimal changes necessary
+* Compare javascript objects
+* Writing and reading DOM faster
