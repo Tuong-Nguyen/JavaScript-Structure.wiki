@@ -7,6 +7,7 @@ vagrant box add williamyeh/ubuntu-trusty64-docker
 REM Init a new machine
 vagrant init williamyeh/ubuntu-trusty64-docker
 ```
+Update vagrantfile to enable 'public_network'
 
 Setup mongoDB docker
 ```cmd
@@ -19,3 +20,6 @@ docker pull mongo
 REM start mongo on port 27017
 docker run --name some-mongo -d mongo
 ```
+
+docker ps
+docker logs [container name]
