@@ -22,8 +22,8 @@ docker run --name some-mongo -d mongo
 ```
 
 * Connect to dockers:
-- IP: Virtual machine IP
-- Port: 27017
+    - IP: Virtual machine IP
+    - Port: 27017
 
 ### Setup MongoClient docker
 ```cmd
