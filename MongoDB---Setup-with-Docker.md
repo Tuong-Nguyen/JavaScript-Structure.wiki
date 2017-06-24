@@ -1,6 +1,6 @@
-Setup MongoDB using Docker
+## Setup MongoDB using Docker
 
-Setup Virtual machine for running containers (vagrant) - this is a Ubuntu with docker installed
+### Setup Virtual machine for running containers (vagrant) - this is a Ubuntu with docker installed
 ```cmd
 REM Add Ubuntu with Docker box
 vagrant box add williamyeh/ubuntu-trusty64-docker
@@ -9,7 +9,7 @@ vagrant init williamyeh/ubuntu-trusty64-docker
 ```
 Update vagrantfile to enable 'public_network'
 
-Setup mongoDB docker
+### Setup mongoDB docker
 ```cmd
 REM Start the virtual machine
 vagrant up
@@ -21,5 +21,21 @@ REM start mongo on port 27017
 docker run --name some-mongo -d mongo
 ```
 
-docker ps
-docker logs [container name]
+* Connect to dockers:
+- IP: Virtual machine IP
+- Port: 27017
+
+### Setup MongoClient docker
+```cmd
+REM add docker
+docker pull mongoclient/mongoclient:2.1.0
+
+REM start docker: MONGO_URL - mongo db server
+docker run -d -p 3000:3000 -e MONGO_URL=mongodb://192.168.0.103:27017 mongoclient/mongoclient:2.1.0
+```
+
+On browser, go to: http://IP:3000 to access MongoClient
+
+### Some docker commands:
+- docker ps
+- docker logs [container name]
