@@ -73,6 +73,7 @@ class SkiDayCount extends React.Component {}
 * Presentation components focus on the **UI** rather than **behavior**
 * Get performance benefit
 * Don't support state or life cycle method, the state should be managed by other "container" like **Redux**
+Ref: [Why should use stateless functional component](https://hackernoon.com/react-stateless-functional-components-nine-wins-you-might-have-overlooked-997b0d933dbc)
 #### Usage
 * Use arrow function, body of the function is jsx elements
 ```js
