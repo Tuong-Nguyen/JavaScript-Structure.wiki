@@ -57,6 +57,17 @@ const title = React.createElement(
 ```
 > Note: Above example JSX, **JSX = javascript + xml**
 # Component
+## Create component
+* Use `React.createClass()`
+```js
+const SkiDayCount = React.createClass({ })
+```
+> Methods are separated by commas
+* Use ES6 class
+```js
+class SkiDayCount extends React.Component {}
+```
+> Methods are defined as functions
 ## Props
 ### Define prop in component tag
 ```jsx
