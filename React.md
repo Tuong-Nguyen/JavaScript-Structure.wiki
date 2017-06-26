@@ -58,16 +58,30 @@ const title = React.createElement(
 > Note: Above example JSX, **JSX = javascript + xml**
 # Component
 ## Create component
-* Use `React.createClass()`
+### Use `React.createClass()`
 ```js
 const SkiDayCount = React.createClass({ })
 ```
 > Methods are separated by commas
-* Use ES6 class
+### Use ES6 class
 ```js
 class SkiDayCount extends React.Component {}
 ```
 > Methods are defined as functions
+### Stateless functional component
+* Stateless functional components are useful for dumb/presentation components
+* Presentation components focus on the **UI** rather than **behavior**
+* Get performance benefit
+* Don't support state or life cycle method, the state should be managed by other "container" like **Redux**
+#### Usage
+* Use arrow function, body of the function is jsx elements
+```js
+const SkiDayCount = (props) => (<div>{props.title}</div>) 
+```
+* Instead of the entire `props` object, we can specify what properties we want to use
+```js
+const SkiDayCount = ({title}) => (<div>{props.title}</div>) 
+```
 ## Props
 ### Define prop in component tag
 ```jsx
