@@ -59,6 +59,7 @@ Use `npm`
 npm install react-icons --save
 ```
 ## Usage
+* Ref: https://gorangajic.github.io/react-icons/fa.html
 * Import
 ```js
 import SnowFlake from 'react-icons/lib/ti/weather-snow'
