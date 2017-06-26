@@ -69,6 +69,26 @@ SkiDayCount.propTypes = {
 * `PropTypes.isRequired`: the property must be required
 * [More PropTypes](https://facebook.github.io/react/docs/typechecking-with-proptypes.html)
 > If the property is invalid, there is warning in browser's console.
+## Custom validation
+* The validation is a **function**
+* If the property is invalid, it returns an error by `new Error()`, otherwise, it returns `null`
+```js
+SkiDayList.propTypes = {
+  days: function(props) {
+    if (!Array.isArray(props.days)) {
+      return new Error(
+        "SkiDayList should be an array"
+      );
+    } else if (!props.days.length) {
+      return new Error(
+        "SkiDayList must have at least one record"
+      );
+    } else {
+      return null;
+    }
+  }
+}
+```
 # React-icons
 ## Install
 Use `npm`
