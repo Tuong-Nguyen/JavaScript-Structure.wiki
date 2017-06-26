@@ -68,3 +68,25 @@ import SnowFlake from 'react-icons/lib/ti/weather-snow'
 ```jsx
 <SnowFlake />
 ```
+# Component list
+* `SkiDayRow` component
+```jsx
+export const SkiDayRow = ({resort, date, powder, backcountry}) => (
+    <tr>
+      <td>{date.getDate()}/{date.getMonth()+1}/{date.getFullYear()}</td>
+      <td>{resort}</td>
+      <td>{powder ? <SnowFlake/> : null}</td>
+      <td>{backcountry ? <Terrain/> : null}</td>
+    </tr>
+);
+```
+* Use `map((<item>, <index>) => ...)` to go through each item
+```jsx
+ {days.map((day, i) => <SkiDayRow key={i}
+                                     resort={day.resort}
+                                     date={day.date}
+                                     powder={day.powder}
+                                     backcountry={day.backcountry}
+    />)}
+```
+* Every child component rendering from an array must has a **key** so that React knows what to update
