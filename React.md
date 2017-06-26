@@ -56,3 +56,14 @@ const title = React.createElement(
  );
 ```
 > Note: Above example JSX, **JSX = javascript + xml**
+# Component
+## Props
+### Define prop in component tag
+```jsx
+render(<SkiDayCount total={50} powder={20} backcountry={10} goal={100} />
+  , document.getElementById('root'));
+```
+* Get prop value. In component `render()` method
+```js
+this.props.total
+```
