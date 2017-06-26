@@ -35,6 +35,20 @@ render(<SkiDayCount total={50} powder={20} backcountry={10} goal={100} />
 ```js
 this.props.total
 ```
+## Default Props
+### Use `defaultProps`
+```jsx
+SkiDayCount.defaultProps = {
+  total: 50,
+  powder:10,
+  backcountry:15,
+  goal:100
+};
+```
+### Use ES6 default value
+```jsx
+export const SkiDayCount = ({total=50, powder=10, backcountry=15, goal=100}) => ()
+```
 # Add method to component
 ## Define
 ```jsx
