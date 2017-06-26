@@ -25,6 +25,8 @@ const SkiDayCount = (props) => (<div>{props.title}</div>)
 ```js
 const SkiDayCount = ({title}) => (<div>{props.title}</div>) 
 ```
+> Watch in Browser console
+> `$r` is "this" in component, for example, to get `props` of component, we use `$r.props`
 # Props
 ## Define prop in component tag
 ```jsx
@@ -49,23 +51,24 @@ SkiDayCount.defaultProps = {
 ```jsx
 export const SkiDayCount = ({total=50, powder=10, backcountry=15, goal=100}) => ()
 ```
-# Add method to component
-## Define
-```jsx
-  percentToDecimal(decimal) {
-    return ((decimal * 100) + '%');
-  }
-  calcGoalProgress(total, goal) {
-    return this.percentToDecimal(total/goal);
-  }
+## Validating with React.PropTypes
+### Import
+```js
+import {PropTypes} from 'react';
 ```
-## Invoke
-In `render()` method
+### Usage
 ```jsx
-  {this.calcGoalProgress(this.props.total, this.props.goal)}
+SkiDayCount.propTypes = {
+  total: PropTypes.number,
+  powder: PropTypes.number,
+  backcountry: PropTypes.number,
+  goal: PropTypes.number.isRequired
+}
 ```
-## Watch in Browser console
-`$r` is "this" in component, for example, to get `props` of component, we use `$r.props`
+* `PropTypes.number`: the property must be a number
+* `PropTypes.isRequired`: the property must be required
+* [More PropTypes](https://facebook.github.io/react/docs/typechecking-with-proptypes.html)
+> If the property is invalid, there is warning in browser's console.
 # React-icons
 ## Install
 Use `npm`
