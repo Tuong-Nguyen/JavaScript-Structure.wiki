@@ -52,3 +52,18 @@ In `render()` method
 ```
 ## Watch in Browser console
 `$r` is "this" in component, for example, to get `props` of component, we use `$r.props`
+# React-icons
+## Install
+Use `npm`
+```
+npm install react-icons --save
+```
+## Usage
+* Import
+```js
+import SnowFlake from 'react-icons/lib/ti/weather-snow'
+```
+* Using
+```jsx
+<SnowFlake />
+```
