@@ -67,3 +67,20 @@ render(<SkiDayCount total={50} powder={20} backcountry={10} goal={100} />
 ```js
 this.props.total
 ```
+## Add method to component
+### Define
+```jsx
+  percentToDecimal(decimal) {
+    return ((decimal * 100) + '%');
+  }
+  calcGoalProgress(total, goal) {
+    return this.percentToDecimal(total/goal);
+  }
+```
+### Invoke
+In `render()` method
+```jsx
+  {this.calcGoalProgress(this.props.total, this.props.goal)}
+```
+### Watch in Browser console
+`$r` is "this" in component, for example, to get `props` of component, we use `$r.props`
