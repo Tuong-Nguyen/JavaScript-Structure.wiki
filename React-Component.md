@@ -90,8 +90,7 @@ SkiDayList.propTypes = {
 }
 ```
 # State
-## Initialize state
-* Initial state of component
+## State with `React.createClass()`
 * Override `getInitialState()`, return state
 ```jsx
 getInitialState() {
@@ -107,6 +106,29 @@ getInitialState() {
      ]
   }
 }
+```
+* Get
+```jsx
+this.state.allSkiDays
+```
+## State with ES6 class
+Set state in the `constructor`
+```jsx
+export class App extends Component{
+  constructor(props) {
+    super(props);
+    this.state = {
+      allSkiDays: [
+        {
+          resort: "SquaW Valley",
+          date: new Date('6/1/2017'),
+          powder: true,
+          backcountry: false
+        }
+        // ...
+      ]
+    };
+  }
 ```
 # React-icons
 ## Install
