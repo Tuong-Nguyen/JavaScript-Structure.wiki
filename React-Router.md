@@ -23,6 +23,7 @@ For dynamic page, using it, we must have a server. [Read more](https://reacttrai
 ```jsx
 <Route path="/" component={App}/>
 ```
+* [Read more](https://reacttraining.com/react-router/web/api/Route)
 ## `path`
 * `path`: an Express-style string, an array of strings, or a regular expression.
 * Be understood by [path-to-regexp](https://www.npmjs.com/package/path-to-regexp) package
