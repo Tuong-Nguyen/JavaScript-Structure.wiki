@@ -1,7 +1,7 @@
 ## Components
 Components let we split the UI into independent, reusable pieces. They are like JavaScript functions which accept inputs (called "props") and return elements describing what should appear on the screen.
 
-Define a component using ES6 class:
+**Define a component using ES6 class**:
 
 ```javascript
 class Welcome extends React.Component {
@@ -10,7 +10,7 @@ class Welcome extends React.Component {
   }
 }
 ```
-Rendering a component
+**Rendering a component**
 
 In order to render a component, we use ReactDom.render(content, container) method.
  - content: component with passing inputs.
