@@ -89,6 +89,25 @@ SkiDayList.propTypes = {
   }
 }
 ```
+# State
+## Initialize state
+* Initial state of component
+* Override `getInitialState()`, return state
+```jsx
+getInitialState() {
+  return {
+     allSkiDays: [
+            {
+              resort: "SquaW Valley",
+              date: new Date('6/1/2017'),
+              powder: true,
+              backcountry: false
+            }
+            // ...
+     ]
+  }
+}
+```
 # React-icons
 ## Install
 Use `npm`
