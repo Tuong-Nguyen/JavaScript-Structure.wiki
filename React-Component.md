@@ -130,23 +130,7 @@ export class App extends Component{
     };
   }
 ```
-# React-icons
-## Install
-Use `npm`
-```
-npm install react-icons --save
-```
-## Usage
-* Ref: https://gorangajic.github.io/react-icons/fa.html
-* Import
-```js
-import SnowFlake from 'react-icons/lib/ti/weather-snow'
-```
-* Using
-```jsx
-<SnowFlake />
-```
-# Component list
+# Load data list to component
 * `SkiDayRow` component
 ```jsx
 export const SkiDayRow = ({resort, date, powder, backcountry}) => (
@@ -168,3 +152,19 @@ export const SkiDayRow = ({resort, date, powder, backcountry}) => (
     />)}
 ```
 * Every child component rendering from an array must has a **key** so that React knows what to update
+# React-icons
+## Install
+Use `npm`
+```
+npm install react-icons --save
+```
+## Usage
+* Ref: https://gorangajic.github.io/react-icons/fa.html
+* Import
+```js
+import SnowFlake from 'react-icons/lib/ti/weather-snow'
+```
+* Using
+```jsx
+<SnowFlake />
+```
