@@ -152,19 +152,3 @@ export const SkiDayRow = ({resort, date, powder, backcountry}) => (
     />)}
 ```
 * Every child component rendering from an array must has a **key** so that React knows what to update
-# React-icons
-## Install
-Use `npm`
-```
-npm install react-icons --save
-```
-## Usage
-* Ref: https://gorangajic.github.io/react-icons/fa.html
-* Import
-```js
-import SnowFlake from 'react-icons/lib/ti/weather-snow'
-```
-* Using
-```jsx
-<SnowFlake />
-```
