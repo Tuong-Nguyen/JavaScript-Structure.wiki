@@ -35,6 +35,6 @@ app.use(mongo({
 ```
 - Load values from file:
 ```javascript
-require('dotenv').config({path: './.env'});
+require('dotenv').config({path: `${__dirname}/.env`});
 ```
 - mongodb-migration - koa-mongo
