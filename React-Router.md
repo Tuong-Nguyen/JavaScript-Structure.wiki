@@ -42,8 +42,29 @@ For dynamic page, using it, we must have a server. [Read more](https://reacttrai
 ```jsx
   this.props.params.filter
 ```
+## IndexRoute
+* To define the default component will be rendered if a route has children.
+* `IndexRoute` has same path to the parent
+```jsx
+<Router>
+  <Route path="/" component={App}>
+    <IndexRoute component={Home}/>
+    <Route path="accounts" component={Accounts}/>
+    <Route path="statements" component={Statements}/>
+  </Route>
+</Router>
+```
+## IndexRedirect
+* Redirect to a route if the parent route is accessed
+```jsx
+<Route path="/" component={App}>
+  <IndexRedirect to="/welcome" />
+  <Route path="welcome" component={Welcome} />
+  <Route path="about" component={About} />
+</Route>
+```
 ## Link
-* It is a component use to link a route
+* <Link> is similar to using an html anchor tag.
 * `to` property: set URL value
 ### Import
 ```jsx
