@@ -41,3 +41,15 @@ For dynamic page, using it, we must have a server. [Read more](https://reacttrai
 ```jsx
   this.props.params.filter
 ```
+## Link
+* It is a component use to link a route
+* `to` property: set URL value
+### Import
+```jsx
+import {Link} from 'react-router';
+```
+### Usage
+```jsx
+<Link to="/" activeClassName="selected"/>
+```
+* `activeClassName`: if the link is active, it's set to a class
