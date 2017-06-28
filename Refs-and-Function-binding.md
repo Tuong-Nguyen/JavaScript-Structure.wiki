@@ -78,16 +78,10 @@ Using `bind()` method to bind itself.
 
  -  Binding using property initializer syntax
  
- In ES6 class:
+In ES6 class:
 
 ```javascript
 export class Test extends Component {
-
-  constructor(props){
-    super(props);
-    this.submit = this.submit.bind(this);
-  }
-
   submit = (e) => {
     e.preventDefault();
     console.log('resort', this.refs.resort.value);
@@ -100,7 +94,8 @@ render(){
     return (
       <form onSubmit={this.submit} className="add-day-form">
 ```
- In stateless function:
+
+In stateless function:
 
 ```javascript
 export const Test = ({ resort,
