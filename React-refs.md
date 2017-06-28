@@ -13,6 +13,7 @@
 ```jsx
 let input = this.refs.myInput;
 ```
+> Note: Do not access `refs` in `componentWillMount`, in this state, the element have not been rendered yet.
 # The `ref` Callback Attribute
 * `ref` attribute can be a callback function
 * Callback will be executed immediately after the component is mounted
