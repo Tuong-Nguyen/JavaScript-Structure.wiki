@@ -9,6 +9,22 @@ const SkiDayCount = React.createClass({ })
 class SkiDayCount extends React.Component {}
 ```
 > Methods are defined as functions
+### No autobind
+Component is created by ES6 has no autobind. If we want to bind a event handler, we must call manually `bind()` method in constructor.
+ES5:
+```jsx
+<input type="button" onClick={this.handleClick} />
+```
+ES6:
+```jsx
+constructor(props) {
+  super(props);
+  this.handleClick = this.handleClick.bind(this)
+}
+```
+```jsx
+<input type="button" onClick={this.handleClick} />
+```
 ## Stateless functional component
 * Stateless functional components are useful for dumb/presentation components
 * Presentation components focus on the **UI** rather than **behavior**
