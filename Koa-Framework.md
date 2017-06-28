@@ -66,7 +66,7 @@ https://www.tutorialspoint.com/koajs/
 
 ## Libraries
 - [koa-router](koa-router)
-- koa-parser
+- [koa-bodyparser](koa-bodyparser)
 
 - [dotenv](dotenv): allow us to define values in .env file and get them to process.env namespace
 - [mongodb-migration](mongdb-migration): tool & library for migrating mongo database which can be used in integration with database. 
