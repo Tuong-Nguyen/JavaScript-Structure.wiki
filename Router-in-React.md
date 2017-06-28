@@ -58,3 +58,38 @@ pathname = this.props.location.pathname;
 filter = this.props.params.filter;
 order = this.props.params.filter;
 ```
+
+## Nesting routes
+
+Creating nested routes is making one route a child of another as following
+
+```javascript
+const routes = (
+    <Router history={hashHistory}>
+        <Route path="/" component={Home} />
+        <Route path="/" component={Left}>
+        	<Route path="about" component={About} />
+        	<Route path="members" component={MemberList} />
+        </Route>
+        <Route path="*" component={Whoops404} />
+    </Router>
+)
+
+render(routes, document.getElementById('react-container'))
+```
+
+A route's component is rendered when that route matches the URL.
+For example, if the URL is `http://localhost/about` then Left and About component would be rendered.
+`About `component is a child of `Left `component, it would be got in `props `of Left component.
+
+```javascript
+export const Left = (props) => 
+	<div className="page">
+		<MainMenu className="main-menu"/>
+		{props.children}
+	</div>
+```
+`{props.children}` is result of render method of About component.
+
+So, a child route would be a property of parent route and got by `children` property.
+Also, in the props contains some properties such as location, params...
