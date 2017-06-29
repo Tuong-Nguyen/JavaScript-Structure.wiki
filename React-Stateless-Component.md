@@ -14,4 +14,9 @@ const SkiDayCount = (props) => (<div>{props.title}</div>)
 ```js
 const SkiDayCount = ({title}) => (<div>{props.title}</div>) 
 ```
-# Benefits
+# When should use?
+We use stateless component whenever possible, i.e when we don't need
+* State
+* Refs
+* Lifecycle methods
+* Child method (for performance, because we should **avoid nested function** in stateless component)
