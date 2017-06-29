@@ -42,7 +42,9 @@ nconf.defaults({
 });
 ```
 
-nconf.get('key')  
+```javascript
+nconf.get('database:port');
+```
 
 **Suggested priority:**
 Defaults > file > argv > env > overrides
