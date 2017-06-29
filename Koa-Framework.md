@@ -70,6 +70,9 @@ https://www.tutorialspoint.com/koajs/
 
 - [nconf](nconf): Key-Value store which can load data from argv - env - file setting. (Preferred!)
 - [dotenv](dotenv): allow us to define values in .env file and get them to process.env namespace
+- [Winston](Winston): node logger
+
+- [koa-morgan]: Http logger which logs http request and response
 
 - [mongodb-migration](mongdb-migration): tool & library for migrating mongo database which can be used in integration with database. 
 
