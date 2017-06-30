@@ -17,6 +17,11 @@ function myReducer(state, action) {
   }
 }
 ```
+* 1 Store. Multiple Reducers
+
+![reducers](https://github.com/Tuong-Nguyen/JavaScript-Structure/blob/master/reducers.JPG)
+* **All** Reducers are called on each dispatch
+
 ### Forbidden in Reducers
 * Mutate arguments
 * Perform side effects
