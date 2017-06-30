@@ -3,7 +3,30 @@
 * ONE immutable **Store** (unidirectional)
 * **Actions** trigger the changes
 * **Reducers** update state
+## Actions
+* Actions are plan JavaScript objects
+* Must have a `type` property that indicates the type of action being performed.
+```jsx
+rateCourse(rating) {
+  return { type: RATE_COURSE, rating: rating };
+}
+```
+* `rateCourse(rating) {...}`: Action creator
+* `{ type: ..., ...}`: Action
+## Store
+* 1 Store
+* Single responsibility: store data
+### Create Store
+```jsx
+let store = createStore(reducer);
+```
+### Store API
+* `store.dispatch(action)`
+* `store.subscribe(listener)`
+* `store.getState()`
+* `replaceReducer(nextReducer)`
 ## Reducers
+* Handle state change
 * It's a function takes **state** and **action** and returns **new state**
 ```jsx
 function myReducer(state, action) {
