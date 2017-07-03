@@ -65,8 +65,9 @@ app.listen(3000);
 https://www.tutorialspoint.com/koajs/
 
 ## Libraries
-- [koa-router](koa-router)
 - [koa-bodyparser](koa-bodyparser)
+- [koa-router](koa-router)
+- [koa-views](koa-views): render html using different template engine.
 
 - [nconf](nconf): Key-Value store which can load data from argv - env - file setting. (Preferred!)
 - [dotenv](dotenv): allow us to define values in .env file and get them to process.env namespace
@@ -76,6 +77,4 @@ https://www.tutorialspoint.com/koajs/
 - [koa-mount](koa-mount): Mount other Koa applications as middleware.
 
 - [mongodb-migration](mongdb-migration): tool & library for migrating mongo database which can be used in integration with database. 
-
 - koa-mongo
-- [koa-views](koa-views): render html using different template engine.
