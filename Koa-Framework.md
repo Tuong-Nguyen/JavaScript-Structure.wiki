@@ -69,6 +69,7 @@ https://www.tutorialspoint.com/koajs/
 - [koa-bodyparser](koa-bodyparser)
 - [koa-router](koa-router)
 - [koa-views](koa-views): render html using different template engine.
+- [koa-session](koa-session): Simple session middleware for Koa. default is cookie-based session and support external store.
 
 - [nconf](nconf): Key-Value store which can load data from argv - env - file setting. (Preferred!)
 - [dotenv](dotenv): allow us to define values in .env file and get them to process.env namespace
