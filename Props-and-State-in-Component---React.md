@@ -61,3 +61,42 @@ Welcome.defaultProps = {
 If `Welcome `is called without a name like this : `const element = <Welcome />` 
 
 it will simply render `<h1> Hello world</h1>` using default props.
+
+## State
+
+Because React has a single strict rule:
+All React components must act like pure functions which don't change their inputs with respect to their props. So, React components would always render the same outputs for the same inputs.
+State allows React components to change their output over time in response to user actions.
+
+Initialization
+
+```javascript
+export class App extends Component {
+  constructor(props) {
+    super(props);
+    this.state = {
+      allSkiDays: [
+        {
+          resort: "Squaw Valley",
+          date: "2016-01-02",
+          powder: true,
+          backcountry: false
+        }
+      ]
+    };
+  }
+```
+Set state
+
+```javascript
+addDay(newDay){
+    this.setState({
+        allSkiDays: [
+          ...this.state.allSkiDays,
+          newDay
+        ]
+    });
+  }
+
+```
+Using setState() method to set new value for state, this method would trigger render() to update UI with new state.
