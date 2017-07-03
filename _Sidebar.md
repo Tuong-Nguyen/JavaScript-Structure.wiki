@@ -2,5 +2,6 @@
 - [JavaScript ES6](JavaScript-ES6)
 - [NodeJs libraries](NodeJs-libraries)
 - [React](React)
+- [Redux](Redux)
 - [Sphera Project](Sphera-Project)
 - [Koa Framework](Koa-Framework)
