@@ -1,6 +1,6 @@
 - [Environment-Setup](Environment-Setup)
 - [JavaScript ES6](JavaScript-ES6)
 - [NodeJs libraries](NodeJs-libraries)
-- [React Component](React-Component)
+- [React](React)
 - [Sphera Project](Sphera-Project)
 - [Koa Framework](Koa-Framework)
