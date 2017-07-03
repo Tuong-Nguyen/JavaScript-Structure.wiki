@@ -1,3 +1,13 @@
+* [React Component](React-Component)
+* [Stateless Component](React-Stateless-Component)
+* [Props and State](Props-and-State-in-Component---React)
+* [Component life cycle](React-Component-Life-cycle)
+* [Refs](React-refs)
+* [Refs and function binding](Refs-and-Function-binding)
+* Router
+   * [Router - Thảo](React-Router)
+   * [Router - Kim](Router-in-React)
+
 # Development environment
 ## Project Seed
 https://github.com/Tuong-Nguyen/JavaScript-Structure/tree/master/ReactReduxStarter
@@ -56,5 +66,3 @@ const title = React.createElement(
  );
 ```
 > Note: Above example JSX, **JSX = javascript + xml**
-# Component
-[React Component](React-Component)
