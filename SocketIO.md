@@ -1,6 +1,6 @@
 # Install
 * `npm install socket.io --save-dev`
-> with koa: 
+> with koa we use `koa-socket`: 
 > * `npm install koa-socket --save-dev`
 # Initialization
 ### Create an undependency socket server.
