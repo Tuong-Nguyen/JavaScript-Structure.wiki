@@ -65,6 +65,7 @@ app.listen(3000);
 https://www.tutorialspoint.com/koajs/
 
 ## Libraries
+- [koa-static](koa-static)
 - [koa-bodyparser](koa-bodyparser)
 - [koa-router](koa-router)
 - [koa-views](koa-views): render html using different template engine.
