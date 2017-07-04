@@ -97,7 +97,14 @@ var time = setInterval(function () {
     socket.broadcast.emit('broadcast', Math.random());
 }, 1000);
 ```
-# More sending
+* To broadcast to a group(room) we can use: `socket.broadcast.to('groupname').emit('broadcast', Math.random());`
+```javascript
+//join room
+ctx.socket.join('roomA');
+socket.broadcast.to('roomA').emit('broadcast', Math.random());
+```
+
+# Some sending example.
 ```javascript
 // send to current request socket client
 socket.emit('message', "this is a test");
