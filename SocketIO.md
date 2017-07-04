@@ -125,3 +125,4 @@ io.sockets.in('game').emit('message', 'cool game');
 io.sockets.socket(socketid).emit('message', 'for your eyes only');
 
 ```
+* To more about socketio please look at [socketio document](https://socket.io/docs/).
