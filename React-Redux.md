@@ -1,3 +1,12 @@
+# Container component structure
+1. Constructor
+   1. Initialize state
+   1. Bind functions
+1. Functions implementation
+1. Render (markup, can move to child component)
+1. PropTypes validation
+1. Connect to Redux
+
 # Dispatch to Props
 There are 3 ways:
 * Calling `dispatch` directly from `props`
