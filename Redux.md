@@ -21,9 +21,9 @@ rateCourse(rating) {
 let store = createStore(reducer);
 ```
 ### Store API
-* `store.dispatch(action)`
+* `store.dispatch(action)`: Dispatches an action. This is the only way to trigger a state change.
 * `store.subscribe(listener)`
-* `store.getState()`
+* `store.getState()`: Returns the current state tree of your application. It is equal to the last value returned by the store's reducer.
 * `replaceReducer(nextReducer)`
 ## Reducers
 * Handle state change
