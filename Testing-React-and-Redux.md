@@ -10,7 +10,16 @@
 | Recommended for the future  |                            |
 ## How
 Mocha + Expect
+```
+npm install mocha expect --save-dev
+```
 ## Where
 In-memory DOM via JSDOM
+```
+npm install jsdom --save-dev
+```
 ## Helper
 Enzyme
+```
+npm install enzyme --save-dev
+```
