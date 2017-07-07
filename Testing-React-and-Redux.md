@@ -23,3 +23,14 @@ Enzyme
 ```
 npm install enzyme --save-dev
 ```
+# React Testing
+# Redux Testing
+## What?
+* Container component
+   * Markup
+   * Behavior
+* Redux
+   * Action Creator
+   * Thunks
+   * Reducers
+   * Store
