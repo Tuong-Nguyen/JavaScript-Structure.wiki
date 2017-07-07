@@ -56,3 +56,4 @@ expect(newState.length).toBe(3);
 ### Thunks
 [How to test Thunks](Testing-Thunks)
 ### Store
+[How to test Store](Testing-Store)
