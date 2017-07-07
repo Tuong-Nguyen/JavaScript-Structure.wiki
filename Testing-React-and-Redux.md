@@ -26,11 +26,12 @@ npm install enzyme --save-dev
 # React Testing
 # Redux Testing
 ## What?
-* [Container component](Container-Component-Testing)
-   * Markup
-   * Behavior
-* Redux
-   * Action Creator
-   * Thunks
-   * Reducers
-   * Store
+### Container component
+[How to test Container component](Container-Component-Testing)
+* Markup
+* Behavior
+### Action Creators
+Action creator is just a function, we can unit test as a ordinary function with `expect`
+### Reducers
+### Thunks
+### Store
