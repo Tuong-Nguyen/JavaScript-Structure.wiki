@@ -4,5 +4,6 @@
 - [React](React)
 - [Redux](Redux)
 - [React State vs Redux State](React-State-vs-Redux-State)
+- [Testing React & Redux](Testing-React-and-Redux)
 - [Sphera Project](Sphera-Project)
 - [Koa Framework](Koa-Framework)
