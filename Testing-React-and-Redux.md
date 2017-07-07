@@ -26,7 +26,7 @@ npm install enzyme --save-dev
 # React Testing
 # Redux Testing
 ## What?
-* Container component
+* [Container component](Container-Component-Testing)
    * Markup
    * Behavior
 * Redux
