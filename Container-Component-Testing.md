@@ -13,8 +13,8 @@
 export class ManageCoursePage extends React.Component {}
 ```
 ## Mount the unconnected component
-`mount`: A method that re-mounts the component. This can be used to simulate a component going through an unmount/mount lifecycle. 
-Ref: http://airbnb.io/enzyme/docs/api/ReactWrapper/mount.html
+* `mount`: A method that re-mounts the component. This can be used to simulate a component going through an unmount/mount lifecycle.
+* Ref: http://airbnb.io/enzyme/docs/api/ReactWrapper/mount.html
 
 ```jsx
 const wrapper = mount(<ManageCoursePage {...props}/>);
