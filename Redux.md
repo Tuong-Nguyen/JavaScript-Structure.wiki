@@ -26,29 +26,7 @@ let store = createStore(reducer);
 * `store.getState()`: Returns the current state tree of your application. It is equal to the last value returned by the store's reducer.
 * `replaceReducer(nextReducer)`
 ## Reducers
-* Handle state change
-* It's a function takes **state** and **action** and returns **new state**
-```jsx
-function myReducer(state, action) {
-  switch (action.type) {
-    case 'INCREMENT_COUNTER':
-      return(Object.assign(
-        {},
-        state,
-        {counter: state.counter + 1}
-      ))
-  }
-}
-```
-* 1 Store. Multiple Reducers
-
-![reducers](https://github.com/Tuong-Nguyen/JavaScript-Structure/blob/master/reducers.JPG)
-* **All** Reducers are called on each dispatch
-
-### Forbidden in Reducers
-* Mutate arguments
-* Perform side effects
-* Call non-pure function
+[Redux Reducers](Redux-Reducers)
 # Redux Flow
 ![Redux flow](https://image.slidesharecdn.com/reactreduxintroduction-151124165017-lva1-app6891/95/react-redux-introduction-33-638.jpg?cb=1448383914)
 # State Immutable
