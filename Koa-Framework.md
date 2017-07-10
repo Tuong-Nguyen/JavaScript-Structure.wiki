@@ -65,18 +65,20 @@ app.listen(3000);
 https://www.tutorialspoint.com/koajs/
 
 ## Libraries
+### Middlewares
 - [koa-static](koa-static)
 - [koa-bodyparser](koa-bodyparser)
 - [koa-router](koa-router)
 - [koa-views](koa-views): render html using different template engine.
 - [koa-session](koa-session): Simple session middleware for Koa. default is cookie-based session and support external store.
+- [koa-mount](koa-mount): Mount other Koa applications as middleware.
 
+### Supported libraries
 - [nconf](nconf): Key-Value store which can load data from argv - env - file setting. (Preferred!)
 - [dotenv](dotenv): allow us to define values in .env file and get them to process.env namespace
 - [Winston](Winston): node logger
-
 - [koa-morgan]: Http logger which logs http request and response
-- [koa-mount](koa-mount): Mount other Koa applications as middleware.
 
+### Database
 - [mongodb-migration](mongdb-migration): tool & library for migrating mongo database which can be used in integration with database. 
 - koa-mongo
