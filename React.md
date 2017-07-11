@@ -11,6 +11,7 @@
 # Development environment
 ## Project Seed
 https://github.com/Tuong-Nguyen/JavaScript-Structure/tree/master/ReactReduxStarter
+## [Debug-React-with-WebStorm](Debug-React-with-WebStorm)
 ## Browser tools
 * [Chrome React Devtool](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en)
 * [Firefox React Devtool](https://addons.mozilla.org/en-US/firefox/addon/react-devtools/)
