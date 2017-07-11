@@ -12,7 +12,7 @@ const SkiDayCount = (props) => (<div>{props.title}</div>)
 ```
 * Instead of the entire `props` object, we can specify what properties we want to use
 ```js
-const SkiDayCount = ({title}) => (<div>{props.title}</div>) 
+const SkiDayCount = ({title}) => (<div>{title}</div>) 
 ```
 # When should use?
 We use stateless component whenever possible, i.e when we don't need
