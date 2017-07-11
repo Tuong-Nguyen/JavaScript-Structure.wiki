@@ -54,6 +54,7 @@ class Welcome extends React.Component {
   }
 }
 
+// default values for Props
 Welcome.defaultProps = {
   name: "world",
 };
