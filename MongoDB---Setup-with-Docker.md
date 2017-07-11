@@ -18,7 +18,7 @@ vagrant ssh
 REM Install mongo docker
 docker pull mongo
 REM start mongo on port 27017
-docker run --name some-mongo -d mongo
+docker run --name some-mongo -p 27017:27017 -d mongo
 ```
 
 * Connect to dockers:
