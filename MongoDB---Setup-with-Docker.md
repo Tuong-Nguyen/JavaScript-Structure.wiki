@@ -37,5 +37,7 @@ docker run -d -p 3000:3000 -e MONGO_URL=mongodb://192.168.104.45:27017 mongoclie
 On browser, go to: http://IP:3000 to access MongoClient
 
 ### Some docker commands:
-- docker ps
-- docker logs [container name]
+- docker ps: list running containers
+- docker logs [container name]: show logs of a container
+- docker ps -a: list all containers (running and stop)
+- docker rm: remove a container
