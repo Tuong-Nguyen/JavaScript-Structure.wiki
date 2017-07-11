@@ -63,6 +63,13 @@ If `Welcome `is called without a name like this : `const element = <Welcome />`
 
 it will simply render `<h1> Hello world</h1>` using default props.
 
+### PropTypes
+```javascript
+Welcome.propTypes = {
+    name: PropTypes.string
+};
+```
+
 ## State
 
 Because React has a single strict rule:
