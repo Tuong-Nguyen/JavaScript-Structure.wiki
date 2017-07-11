@@ -34,7 +34,7 @@ Our `Welcome` component returns a `<h1>Hello, Sara</h1>` element as the result a
 
 Props is short for "properties". They are passed to component, similar to how an argument is passed to a function.
 
-For example: pass a property `name` with value "Sara" to Welcome component.
+_For example_: pass a property `name` with value "Sara" to Welcome component.
 
 ```javascript
 class Welcome extends React.Component {
@@ -46,7 +46,7 @@ class Welcome extends React.Component {
 const element = <Welcome name="Sara" />;
 ```
 
-Also, a component can have default props.
+Also, a component can have **default props**.
 ```javascript
 class Welcome extends React.Component {
   render() {
