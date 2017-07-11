@@ -41,3 +41,6 @@ On browser, go to: http://IP:3000 to access MongoClient
 - docker logs [container name]: show logs of a container
 - docker ps -a: list all containers (running and stop)
 - docker rm: remove a container
+- docker start [container name]: start a container
+- docker stop [container name]: stop a container
+https://docs.docker.com/engine/reference/commandline
