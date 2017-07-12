@@ -31,8 +31,9 @@ Our `Welcome` component returns a `<h1>Hello, Sara</h1>` element as the result a
 
 
 ## Props
+*React strict rule*: All React components must act like pure functions which don't change their inputs with respect to their props. So, React components would always render the same outputs for the same inputs.  
 
-Props is short for "properties". They are passed to component, similar to how an argument is passed to a function.
+Props is short for "properties". They are passed to component (Props are _read-only_), similar to how an argument is passed to a function.
 
 _For example_: pass a property `name` with value "Sara" to Welcome component.
 
