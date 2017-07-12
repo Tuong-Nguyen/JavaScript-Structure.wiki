@@ -64,13 +64,15 @@ If `Welcome `is called without a name like this : `const element = <Welcome />`
 it will simply render `<h1> Hello world</h1>` using default props.
 
 ### PropTypes
-Define the type of Properties and validation for them.
+Define the type of Properties. If the Props' values are not correct, an warning is displayed on console.
 
 ```javascript
 Welcome.propTypes = {
     name: PropTypes.string
 };
 ```
+
+For React 15.5, please uses this package https://www.npmjs.com/package/prop-types instead of `React.PropTypes`
 
 ## State
 
