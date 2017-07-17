@@ -31,7 +31,7 @@ REM add docker
 docker pull mongoclient/mongoclient:2.1.0
 
 REM start docker: MONGO_URL - mongo db server
-docker run -d -p 3000:3000 -e MONGO_URL=mongodb://192.168.104.45:27017 mongoclient/mongoclient:2.1.0
+docker run -p 3000:3000 -e MONGO_URL=mongodb://192.168.104.45:27017 -d mongoclient/mongoclient:2.1.0
 ```
 
 On browser, go to: http://IP:3000 to access MongoClient
