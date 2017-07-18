@@ -7,7 +7,7 @@
 * Router
    * [Router Brief](React-Router)
    * [Router More details](Router-in-React)
-
+* [Steps to create a React page](Steps-for-creating-a-React-page)
 # Development environment
 ## Project Seed
 https://github.com/Tuong-Nguyen/JavaScript-Structure/tree/master/ReactReduxStarter
