@@ -75,6 +75,11 @@ Welcome.propTypes = {
 
 For React 15.5, please uses this package https://www.npmjs.com/package/prop-types instead of `React.PropTypes`
 
+### Composition vs Inheritance (https://facebook.github.io/react/docs/composition-vs-inheritance.html)
+React prefers Composition over Inheritance (Inheritance is never required). Component Props can be passed arbitrary values (primitive values, React component, function, ...).
+
+`this.props.children`: are components inside the component.
+
 ## State
 
 Because React has a single strict rule:
