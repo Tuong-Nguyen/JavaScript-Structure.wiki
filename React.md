@@ -5,8 +5,8 @@
 * [Refs](React-refs)
 * [Refs and function binding](Refs-and-Function-binding)
 * Router
-   * [Router - Thảo](React-Router)
-   * [Router - Kim](Router-in-React)
+   * [Router Brief](React-Router)
+   * [Router More details](Router-in-React)
 
 # Development environment
 ## Project Seed
