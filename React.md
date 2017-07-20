@@ -1,7 +1,7 @@
 * [React Component](React-Component)
 * [Stateless Component](React-Stateless-Component)
 * [Props and State](Props-and-State-in-Component---React)
-* [Function binding](Function-binding)
+* [2-way function binding](2-way-Function-binding)
 * [Component life cycle](React-Component-Life-cycle)
 * [Refs](React-refs)
 * Router
