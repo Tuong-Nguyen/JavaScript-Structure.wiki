@@ -1,4 +1,4 @@
-## Function binding
+## 2-way function binding
 
 Two way to bind a function to a component as following:
 
