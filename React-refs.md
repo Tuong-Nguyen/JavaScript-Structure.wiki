@@ -17,7 +17,9 @@ let input = this.refs.myInput;
 # The `ref` Callback Attribute
 * `ref` attribute can be a callback function
 * Callback will be executed immediately after the component is mounted
-* Referenced component will be passed in as a parameter
+* Referenced element will be passed in as a parameter
+* For stateless component, this is the only way for parent access element of child component.
+
 ```jsx
 render() {
   return (
