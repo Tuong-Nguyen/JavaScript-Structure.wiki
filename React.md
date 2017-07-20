@@ -1,9 +1,9 @@
 * [React Component](React-Component)
 * [Stateless Component](React-Stateless-Component)
 * [Props and State](Props-and-State-in-Component---React)
+* [Function binding](Function-binding)
 * [Component life cycle](React-Component-Life-cycle)
 * [Refs](React-refs)
-* [Refs and function binding](Refs-and-Function-binding)
 * Router
    * [Router Brief](React-Router)
    * [Router More details](Router-in-React)
