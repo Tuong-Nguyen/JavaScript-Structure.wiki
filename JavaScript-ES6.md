@@ -196,3 +196,25 @@ System.import('some_module')
 
 # Practices
 http://es6katas.org/
+
+### Environment setup: 
+- babel
+- mocha
+- chai
+
+- Install packages
+```
+npm install babel-core --save-dev
+npm install babel-preset-es2015 --save-dev
+npm install mocha chai --save-dev
+```
+
+- Configure .babelrc for ES6
+```json
+{
+  "presets": ["es2015"]
+}
+```
+
+- Set mocha to use babel for ES6
+mocha --compilers js:babel-core/register
