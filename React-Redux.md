@@ -7,6 +7,20 @@
 1. PropTypes validation
 1. Connect to Redux
 
+# Map State to Props
+Mapping Redux State to Props of component whenever the Redux State changes.
+
+```javascript
+function mapStateToProps(state) {
+    return {
+        appState: state
+    };
+}
+```
+
+- Note: 
+When mapStateToProps is CPU intensively, memoize (https://github.com/addyosmani/memoize.js) for performance (caching returned value when input does not change).
+
 # Dispatch to Props
 There are 3 ways:
 * Calling `dispatch` directly from `props`
