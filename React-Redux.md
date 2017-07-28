@@ -21,7 +21,9 @@ function mapStateToProps(state) {
 - Note: 
 When mapStateToProps is CPU intensively, memoize (https://github.com/addyosmani/memoize.js) for performance (caching returned value when input does not change).
 
-# Dispatch to Props
+# Map Dispatch to Props
+Map actions to Props of compoment for calling in handler.
+
 There are 3 ways:
 * Calling `dispatch` directly from `props`
 * Use `mapDispatchToProps` manually mapping dispatch
