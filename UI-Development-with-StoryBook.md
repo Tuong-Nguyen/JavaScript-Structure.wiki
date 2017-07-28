@@ -36,3 +36,6 @@ storiesOf('materialUI.Button', module)
 ```
 npm run storybook
 ```
+
+### Add-ons
+- [StoryShot](StoryShot---Snapshot-Tests-with-StoryBook)
