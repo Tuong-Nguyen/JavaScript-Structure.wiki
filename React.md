@@ -8,6 +8,8 @@
    * [Router Brief](React-Router)
    * [Router More details](Router-in-React)
 * [Steps to create a React page](Steps-for-creating-a-React-page)
+* [UI Development with StoryBook](UI-Development-with-StoryBook)
+
 # Development environment
 ## Project Seed
 https://github.com/Tuong-Nguyen/JavaScript-Structure/tree/master/ReactReduxStarter
