@@ -2,6 +2,7 @@
 - [JavaScript ES6](JavaScript-ES6)
 - [NodeJs libraries](NodeJs-libraries)
 - [React](React)
+- [React Material-UI](React-Material-UI)
 - [Redux](Redux)
 - [React State vs Redux State](React-State-vs-Redux-State)
 - [Testing React & Redux](Testing-React-and-Redux)
