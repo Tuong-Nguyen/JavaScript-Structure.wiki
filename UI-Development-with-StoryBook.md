@@ -38,4 +38,4 @@ npm run storybook
 ```
 
 ### Add-ons
-- [StoryShot](StoryShot---Snapshot-Tests-with-StoryBook)
+- [StoryShot: Snapshot tests with Storybook](StoryShot---Snapshot-Tests-with-StoryBook)
