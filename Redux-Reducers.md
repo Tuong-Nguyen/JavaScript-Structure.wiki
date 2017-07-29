@@ -3,7 +3,11 @@
 * It's a function takes **state** and **action** and returns **new state**
 * 1 Store. Multiple Reducers
 * **All** Reducers are called on each dispatch
+
 ![reducers](https://github.com/Tuong-Nguyen/JavaScript-Structure/blob/master/reducers.JPG)
+
+Each reducer manipulates a slice of State.
+
 ## Forbidden in Reducers
 * Mutate arguments
 * Perform side effects
