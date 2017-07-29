@@ -11,7 +11,9 @@
 Mapping Redux State to Props of component whenever the Redux State changes.
 
 ```javascript
-function mapStateToProps(state) {
+// state: Redux state
+// ownProps: component's props
+function mapStateToProps(state, ownProps) {
     return {
         appState: state
     };
