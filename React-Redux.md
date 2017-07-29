@@ -7,7 +7,7 @@
 1. PropTypes validation
 1. Connect to Redux
 
-# Map State to Props
+## Map State to Props
 Mapping Redux State to Props of component whenever the Redux State changes.
 
 ```javascript
@@ -21,14 +21,15 @@ function mapStateToProps(state) {
 - Note: 
 When mapStateToProps is CPU intensively, memoize (https://github.com/addyosmani/memoize.js) for performance (caching returned value when input does not change).
 
-# Map Dispatch to Props
+## Map Dispatch to Props
 Map actions to Props of compoment for calling in handler.
 
 There are 3 ways:
 * Calling `dispatch` directly from `props`
 * Use `mapDispatchToProps` manually mapping dispatch
 * Mapping dispatch with `bindActionCreators`
-## Calling `dispatch` directly
+
+### Calling `dispatch` directly
 * `connect` function
 ```js
 export default connect(mapStateToProps)(CoursesPage);
@@ -46,7 +47,7 @@ CoursesPage.propTypes = {
   // ...
 }
 ```
-## Use `mapDispatchToProps` manually mapping dispatch
+### Use `mapDispatchToProps` manually mapping dispatch
 * `mapDispatchToProps`
 ```js
 function mapDispatchToProps(dispatch) {
@@ -72,7 +73,7 @@ CoursesPage.propTypes = {
   // ...
 }
 ```
-## Mapping dispatch with `bindActionCreators`
+### Mapping dispatch with `bindActionCreators`
 * Import `bindActionCreators` from `redux`
 ```js
 import {bindActionCreators} from 'redux';
@@ -101,4 +102,17 @@ CoursesPage.propTypes = {
   actions: PropTypes.object.isRequired,
   // ...
 }
+```
+
+# Entry Point
+
+```javascript
+// Create Redux store and configure it with reducers
+const store = configureStore();
+
+// Provider component sends store to its children through props
+ReactDOM.render(
+<Provider store={store}>
+    <app />
+</Provider>
 ```
