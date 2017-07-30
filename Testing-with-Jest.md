@@ -4,6 +4,10 @@ Automatically mocking all modules -> Specify what NOT to mock
 
 # Mock
 
+- Return pre-determined values.
+- Verify how many times function has been called; with what arguments.
+- Track objects instantiated from a mock with the 'new' keyword.
+
 #### Disable mocking
 - Disable mocking for a Single Module
 ```javascript
@@ -14,3 +18,11 @@ jest.dontMock("myModule")
 
 ### Manual mocks
 `__mocks__` folder: Manual mocks
+
+
+
+# Test (Jasmine based)
+- `beforeEach` - `afterEach` - `beforeAll` - `afterAll`
+- `describe`: group of test
+- `it`: define a single test
+- Assertion: `expect` - `assert`
