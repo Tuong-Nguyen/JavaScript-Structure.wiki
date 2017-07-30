@@ -26,3 +26,25 @@ jest.dontMock("myModule")
 - `describe`: group of test
 - `it`: define a single test
 - Assertion: `expect` - `assert`
+
+# Configuration
+jest section in `package.json`
+
+```json
+"jest": {
+    "scriptPreprocessor": "<rootDir>/node_modules/babel-jest",
+    "testFileExtensions": [
+      "es6",
+      "js"
+    ],
+    "moduleFileExtensions": [
+      "js",
+      "json",
+      "es6"
+    ],
+    "unmockedModulePathPatterns": [
+      "react"
+    ],
+    "collectCoverage": true
+  }
+```
