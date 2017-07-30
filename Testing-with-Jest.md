@@ -10,3 +10,7 @@ Automatically mocking all modules -> Specify what NOT to mock
 jest.dontMock("myModule")
 ```
 - Libraries (ie: jQuery, Underscore) are usually not mocked: specify in `package.json`
+- Toggling automatic mocking: `jest.autoMockOff()` - `jest autoMockOn()`
+
+### Manual mocks
+`__mocks__` folder: Manual mocks
