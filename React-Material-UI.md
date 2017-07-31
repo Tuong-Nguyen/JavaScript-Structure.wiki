@@ -120,3 +120,4 @@ function ComponentWithTheme(props) {
   // ...
 }
 ```
+> **Note: Can be used to write a custom component that has the same theme.**
