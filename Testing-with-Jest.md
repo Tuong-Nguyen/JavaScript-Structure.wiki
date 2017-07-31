@@ -21,14 +21,14 @@ Full featured test framework:
 
 ### Mock module: 
 
-Jest can mock a module with command `jest.mock('<module name>')`. After that, `require('<module name>')` (or import) will return the mock module.  
-
-This is good for mocking dependent modules of module under test.
-
+Jest can mock a module with command `jest.mock('<module name>')`. After that, `require('<module name>')` (or import) will return the mock module.   
+  
+This is good for mocking dependent modules of module under test.  
+  
 With `import`, a single variable is used for the mock module. Each test will add data into mock module. We may need to use `mock.mockReset()` in `beforeEach` for resetting the data.
 
 ### Manual mocks
-A mock module for a module could be placed in `__mocks__` folder which is placed in the same folder of the real module.
+A mock version for a module could be placed in `__mocks__` folder which is placed in the same folder of the real module.  
 Jest will use that mocked module implementation instead of its default implementation.
  
 ## Run Test
