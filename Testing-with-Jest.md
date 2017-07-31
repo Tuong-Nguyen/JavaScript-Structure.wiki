@@ -1,50 +1,50 @@
-## Jest
-Jasmine-based Test framework
-Automatically mocking all modules -> Specify what NOT to mock
+# Jest
+Full featured test framework:
+- Test framework
+- Assertion
+- Mock
 
-# Mock
-
-- Return pre-determined values.
-- Verify how many times function has been called; with what arguments.
-- Track objects instantiated from a mock with the 'new' keyword.
-
-#### Disable mocking
-- Disable mocking for a Single Module
-```javascript
-jest.dontMock("myModule")
-```
-- Libraries (ie: jQuery, Underscore) are usually not mocked: specify in `package.json`
-- Toggling automatic mocking: `jest.autoMockOff()` - `jest autoMockOn()`
-
-### Manual mocks
-`__mocks__` folder: Manual mocks
-
-
-
-# Test (Jasmine based)
+## Test (Jasmine based)
 - `beforeEach` - `afterEach` - `beforeAll` - `afterAll`
 - `describe`: group of test
 - `it`: define a single test
-- Assertion: `expect` - `assert`
 
-# Configuration
-jest section in `package.json`
+## Assertion
+- expect
 
-```json
-"jest": {
-    "scriptPreprocessor": "<rootDir>/node_modules/babel-jest",
-    "testFileExtensions": [
-      "es6",
-      "js"
-    ],
-    "moduleFileExtensions": [
-      "js",
-      "json",
-      "es6"
-    ],
-    "unmockedModulePathPatterns": [
-      "react"
-    ],
-    "collectCoverage": true
-  }
-```
+## Mock
+- Create mock function: `const mock = jest.fn()`
+- Return pre-determined values: `mock.mockReturnValue(3)` - `mock.mockReturnValueOnce(3)`
+- Set simple implementation: `sum.mockImplementation((a, b) => 3);` - `sum.mockImplementationOnce((a, b) => 3);`
+- Verify how many times function has been called; with what arguments: `expect(mock).toBeCalledWith(1, 2)` - `mock.mock.calls`
+- Track objects instantiated from a mock with the 'new' keyword: `mock.mock.instances`
+
+### Mock module: 
+
+Jest can mock a module with command `jest.mock('<module name>')`. After that, `require('<module name>')` (or import) will return the mock module.  
+
+This is good for mocking dependent modules of module under test.
+
+With `import`, a single variable is used for the mock module. Each test will add data into mock module. We may need to use `mock.mockReset()` in `beforeEach` for resetting the data.
+
+### Manual mocks
+A mock module for a module could be placed in `__mocks__` folder which is placed in the same folder of the real module.
+Jest will use that mocked module implementation instead of its default implementation.
+ 
+## Run Test
+### Single run all test:
+`jest`
+
+### Test coverage:
+Run test and give the code coverage report
+
+`jest --coverage`
+
+### Continuous testing:
+Watch the file changes and run tests
+`jest --watch`
+
+There are some options of tests to be run:
+- Run all tests.
+- Run tests which are affected by the changes.
+- Run selected tests (Pattern).
