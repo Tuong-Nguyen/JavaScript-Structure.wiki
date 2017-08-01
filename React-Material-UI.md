@@ -107,7 +107,9 @@ const style = {
       {'inline-style'}
     </Button>
 ```
-# Access The Theme in Component
+# Custom Component
+Create a custom component that has the same theme with other material-ui components
+## Access The Theme in Component
 * Use Higher-order Component (HoC) `withTheme()`
 ```jsx
 export default withTheme(ComponentWithTheme);
@@ -120,4 +122,3 @@ function ComponentWithTheme(props) {
   // ...
 }
 ```
-> **Note: Can be used to write a custom component that has the same theme.**
