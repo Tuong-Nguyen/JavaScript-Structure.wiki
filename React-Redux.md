@@ -50,6 +50,8 @@ CoursesPage.propTypes = {
 }
 ```
 ### Use `mapDispatchToProps` manually mapping dispatch
+**This is a preferred way in 3 options. The main reason is that all the actions are defined explicitly in `props`**
+
 * `mapDispatchToProps`
 ```js
 function mapDispatchToProps(dispatch) {
