@@ -7,6 +7,7 @@ When the data is calculated every time the component is updated, if the state tr
 * Selectors are **shallow compared**
 ## Creating a Memoized Selector
 * Create memoized selector by using `createSelector` function
+* `createSelector`'s arguments are **immutable**
 * `createSelector` take 2 arguments
    * Array of input-selectors
    * Transform function
