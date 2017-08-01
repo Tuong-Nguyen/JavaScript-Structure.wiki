@@ -4,6 +4,7 @@ When the data is calculated every time the component is updated, if the state tr
 * Use [Reselect](https://github.com/reactjs/reselect) library for creating memoized, composable selector function.
 * The selector will call the transform function with the values of input-selectors as arguments and return the result
    * If the values of input-selectors are the same as previous call to selector, it will return the previously computed value instead of calling the transform function.
+* Selectors are **shallow compared**
 ## Creating a Memoized Selector
 * Create memoized selector by using `createSelector` function
 * `createSelector` take 2 arguments
@@ -56,3 +57,5 @@ const mapStateToProps = (state, props) => {
   }
 }
 ```
+## Sharing Selectors across multiple components
+http://redux.js.org/docs/recipes/ComputingDerivedData.html#sharing-selectors-across-multiple-components
