@@ -1,29 +1,39 @@
 # Planning
+## Test Framework
+* [Jest](https://github.com/Tuong-Nguyen/JavaScript-Structure/wiki/Testing-with-Jest)
+This is a preferred way.
+
+* Mocha + Expect
+```
+npm install mocha expect --save-dev
+```
+
+## Where
+In-memory DOM via JSDOM
+```
+npm install jsdom --save-dev
+```
+
+## Helper
+Enzyme
+```
+npm install enzyme --save-dev
+```
+
+# React Testing
 ## What
-* Presentation component
-### Rendering Options
+### Presentation component
+#### Rendering Options
 | Shallow Render              | Render into Document       |
 |-----------------------------|----------------------------|
 | Fast                        |           Slower           |
 | Test in isolation           |   Test set of components   |
 | No refs or interactions yet | Test refs and interactions |
 | Recommended for the future  |                            |
-## How
-Mocha + Expect
-```
-npm install mocha expect --save-dev
-```
-## Where
-In-memory DOM via JSDOM
-```
-npm install jsdom --save-dev
-```
-## Helper
-Enzyme
-```
-npm install enzyme --save-dev
-```
-# React Testing
+
+- Different UIs with `props` values: Using [StoryBook](UI-Development-with-StoryBook) - [StoryShot](StoryShot---Snapshot-Tests-with-StoryBook) will generate Snapshot tests for those stories.
+- Interaction - `props`'s handler are called with correct arguments when user interacts to the component (ie: user clicks on Submit, ...). 
+
 # Redux Testing
 ## What?
 ### Container component
