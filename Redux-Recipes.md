@@ -1,0 +1,1 @@
+* **I want efficiently compute derived data from the Redux store.** [Memoized Selectors](Redux---Memoized-Selectors)
