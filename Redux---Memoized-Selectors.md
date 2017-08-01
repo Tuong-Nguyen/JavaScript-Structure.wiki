@@ -1,7 +1,9 @@
 # Use Case
 When the data is calculated every time the component is updated, if the state tree is large or the calculation is expensive, repeating the calculation on every update may cause performance problems.
 # Solution
-Use [Reselect](https://github.com/reactjs/reselect) library for creating memoized, composable selector function.
+* Use [Reselect](https://github.com/reactjs/reselect) library for creating memoized, composable selector function.
+* The selector will call the transform function with the values of input-selectors as arguments and return the result
+   * If the values of input-selectors are the same as previous call to selector, it will return the previously computed value instead of calling the transform function.
 ## Creating a Memoized Selector
 * Create memoized selector by using `createSelector` function
 * `createSelector` take 2 arguments
