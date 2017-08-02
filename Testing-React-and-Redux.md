@@ -44,7 +44,7 @@ npm install enzyme --save-dev
 Action creator is just a function, we can unit test as a ordinary function with `expect`
 ### Reducers
 * Generate reducer tests with [Redux Test Recorder](https://github.com/conorhastings/redux-test-recorder)
-* Create reducer tests manually
+* Create reducer tests manually - Reducers are pure function so testing them are quite easy.
 #### Steps:
 * Arrange initial state and data
 ```jsx
