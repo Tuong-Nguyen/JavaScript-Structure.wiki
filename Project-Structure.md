@@ -14,6 +14,7 @@
          * `<component>Container.test.js`: 
             * Test configuration: check that the Presentation components are configured with correct values.
             * Test handler methods.
+            * Test logic of mapStateToProps method - This method can be refactored into [`Selectors`](Redux---Memoized-Selectors) functions.
    * reducers `<component>Reducer.js`
    * actions/thunks `<component>Actions.js`
 * ...
