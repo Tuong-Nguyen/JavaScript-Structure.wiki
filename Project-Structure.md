@@ -5,10 +5,10 @@
    * actions/thunks
 * [feature] (ex: courses)
    * components:
-      * presentation components: `<feature>.js`
-      * container components: `<feature>Container.js`
-   * reducers `<feature>Reducer.js`
-   * actions/thunks `<feature>Actions.js`
+      * presentation components: `<component>.js`
+      * container components: `<component>Container.js`
+   * reducers `<component>Reducer.js`
+   * actions/thunks `<component>Actions.js`
 * ...
 * app.js
 * storeConfig.js
