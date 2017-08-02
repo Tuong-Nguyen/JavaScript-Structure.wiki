@@ -13,6 +13,12 @@ Mock 2 things:
 import thunk from 'redux-thunk';
 import configureMockStore from 'redux-mock-store';
 ```
+
+## Create mock store with initial state
+```jsx
+    const store = mockStore({courses:[]});
+```
+
 ## Configure mock store with `thunk` middleware
 ```jsx
 const middleware = [thunk];
@@ -22,15 +28,7 @@ const mockStore = configureMockStore(middleware);
 ```jsx
 it('should create BEGIN_AJAX_CALL and LOAD_COURSES_SUCCESS when loading courses', (done) => {});
 ```
-## Create mock store with expected actions
-```jsx
-    const expectedActions = [
-      {type: types.BEGIN_AJAX_CALL},
-      {type: types.LOAD_COURSES_SUCCESS, body: {course:[{id: 1, firstName:'Cory', lastName:'House'}]}}
-    ];
-
-    const store = mockStore({courses:[]}, expectedActions);
-```
+## Mock the API to return Promise. 
 ## Dispatch the actions and assert the promise callback
 ```jsx
     store.dispatch(courseActions.loadCourses()).then(()=>{
