@@ -1,0 +1,49 @@
+## Installation
+
+**Using npm:**
+
+`$ npm install axios`
+
+**Import:**
+
+import axios from 'axios';
+
+## Usage
+
+Perform a Get request:
+
+```javascript
+axios.get('http://192.168.104.45:4001/authors')
+      .then((response) => {
+        expect(response.data.length).toEqual(3);
+      })
+      .catch((error) => {
+        console.log(error);
+      })
+```
+
+Perform a Post request:
+
+```javascript
+const author = {
+      firstName: "Cory",
+      lastName: "House"
+    };
+
+axios.post('http://192.168.104.45:4001/authors', author)
+    .then((response) => {
+      expect(response.status).toEqual(201);
+    })
+    .catch((error) => {
+        console.log(error);
+    });
+```
+Axios is a promises-based HTTP Client. It would return a promise and allow to access response in `then()` block if request is success or `catch()` block if request is fail.
+
+The `response `contains multiple information such as `status`, `data`, `statusText`, `header`...
+
+Using `error.response` to access information about failed request. e.g `error.response.status`.
+
+Besides `post` and `get`, there are also methods named after the http methods `delete`, `head`, `put` and `patch`.
+
+The methods `post`, `put` and `patch` require a parameter containing the data to be sent.
