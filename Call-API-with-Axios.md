@@ -47,3 +47,14 @@ Using `error.response` to access information about failed request. e.g `error.re
 Besides `post` and `get`, there are also methods named after the http methods `delete`, `head`, `put` and `patch`.
 
 The methods `post`, `put` and `patch` require a parameter containing the data to be sent.
+
+To send custom headers supply an object containing the headers as the last argument:
+
+```javascript
+var config = {
+  headers: {'X-My-Custom-Header': 'Header-Value'}
+};
+
+axios.get('http://192.168.104.45:4001/authors', config);
+axios.post('http://192.168.104.45:4001/authors', { firstName: 'Marlon' }, config);
+```
