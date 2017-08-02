@@ -10,7 +10,7 @@ import axios from 'axios';
 
 ## Usage
 
-Perform a Get request:
+**Perform a Get request:**
 
 ```javascript
 axios.get('http://192.168.104.45:4001/authors')
@@ -22,7 +22,7 @@ axios.get('http://192.168.104.45:4001/authors')
       })
 ```
 
-Perform a Post request:
+**Perform a Post request:**
 
 ```javascript
 const author = {
@@ -58,3 +58,20 @@ var config = {
 axios.get('http://192.168.104.45:4001/authors', config);
 axios.post('http://192.168.104.45:4001/authors', { firstName: 'Marlon' }, config);
 ```
+
+**Performing Multiple Requests simultaneously:**
+
+```javascript
+
+axios.all([
+    axios.get('http://192.168.104.45:4001/authors');
+    axios.get('http://192.168.104.45:4001/courses')
+  ])
+  .then(axios.spread(function (authorsResponse, coursesResponse) {
+    console.log('Authors', authorsResponse.data);
+    console.log('Courses', coursesResponse.data);
+  }));
+
+```
+
+To execute multiple requests in parallel, provide an array argument to `axios.all`. When all requests are complete, we will receive an array containing the response objects in the same order they were sent. Alternatively we can use `axios.spread` like above to spread the array into multiple arguments. 
