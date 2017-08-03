@@ -2,4 +2,5 @@
 * **I want implement undo/redo features for the application.** [Undo History](Implement-Undo-History)
 * **Think about the application data I need to manage.** [Shape of State](Shape-of-State)
 * **I don't want use `switch...case` in reducer.** [Refactoring Reducers](Refactoring-Reducers)
-* **How should I store the data in State.** [Normalized Data in State](Normalized-Data-in-State)
+* **How should I store the data in State?** [Normalized Data in State](Normalized-Data-in-State)
+* **I want reduce duplication by reusing the same common logic for each data type.** [Reusing Reducer Logic](Reusing-Reducer-Logic)
