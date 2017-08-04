@@ -1,0 +1,4 @@
+# Chrome Extensions
+* [React DevTool](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi):  shows you the root React components that were rendered on the page, as well as the subcomponents that they ended up rendering.
+* [Redux DevTool](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd): provides power-ups for your Redux development workflow. Apart from Redux, it can be used with any other architectures which handle the state.
+* [ImmutableJS Object Format](https://chrome.google.com/webstore/detail/immutablejs-object-format/hgldghadipiblonfkkicmgcbbijnpeog): Transforms Immutable JS objects to a more readable format when they are logged to the console.
