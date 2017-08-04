@@ -1,5 +1,5 @@
 # Reusable utility functions
-* Utilities to handle the "slide-of-state" logic for the top-level app reducer
+* Utilities to handle the "slice-of-state" logic for the top-level app reducer
 * Put all functions to a single file `reducerUtilities.js`
 ## `updateObject`
 ```jsx
