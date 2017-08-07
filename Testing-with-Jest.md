@@ -36,6 +36,12 @@ With `import`, a single variable is used for the mock module. Each test will add
 ### Manual mocks
 A mock version for a module could be placed in `__mocks__` folder which is placed in the same folder of the real module.  
 Jest will use that mocked module implementation instead of its default implementation.
+
+### Mock method of an object
+`spy = jest.spyOn(object, '<method>')` https://facebook.github.io/jest/docs/jest-object.html#jestspyonobject-methodname  
+
+- Track calls to object.method().
+- Mock the object.method with `spy.mockImplementation(() => customImplementation)`
  
 ## Run Test
 ### Single run all test:
