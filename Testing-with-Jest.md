@@ -7,16 +7,22 @@ Full featured test framework:
 ## Test (Jasmine based)
 - `beforeEach` - `afterEach` - `beforeAll` - `afterAll`
 - `describe`: group of test
-- `it`: define a single test
+- `test`: define a single test
 
 ## Assertion
 - expect
 
 ## Mock
 - Create mock function: `const mock = jest.fn()`
-- Return pre-determined values: `mock.mockReturnValue(3)` - `mock.mockReturnValueOnce(3)`
-- Set simple implementation: `sum.mockImplementation((a, b) => 3);` - `sum.mockImplementationOnce((a, b) => 3);`
-- Verify how many times function has been called; with what arguments: `expect(mock).toBeCalledWith(1, 2)` - `mock.mock.calls`
+- Return pre-determined values: 
+      - `mock.mockReturnValue(3)`
+      - `mock.mockReturnValueOnce(3)`
+- Set simple implementation: 
+      -`sum.mockImplementation((a, b) => 3);`
+      - `sum.mockImplementationOnce((a, b) => 3);`
+- Verify how many times function has been called; with what arguments: 
+      -`expect(mock).toBeCalledWith(1, 2)` 
+      - `mock.mock.calls`: array of arguments which this method was called with
 - Track objects instantiated from a mock with the 'new' keyword: `mock.mock.instances`
 
 ### Mock module: 
