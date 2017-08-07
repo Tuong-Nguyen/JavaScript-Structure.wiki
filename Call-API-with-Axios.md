@@ -137,4 +137,4 @@ we can cancel a request using cancel token
       .then(done, done);
 
     source.cancel("by user");
-```When request is ca
+```
