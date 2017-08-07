@@ -9,5 +9,6 @@
 - [React State vs Redux State](React-State-vs-Redux-State)
 - [Testing React & Redux](Testing-React-and-Redux)
 - [Redux Recipes](Redux-Recipes)
+- [Project Structure](Project-Structure)
 - [Sphera Project](Sphera-Project)
 - [Koa Framework](Koa-Framework)
