@@ -37,6 +37,15 @@ const theme = createMuiTheme({
   <Component />
 </MuiThemeProvider>
 ``` 
+## Change Theme to Dark
+The default theme is light. We can make a theme dark by setting `type` to `dark`
+```jsx
+const theme = createMuiTheme({
+  palette: createPalette({
+    type: 'dark', // Switching the dark mode on is a single property value change.
+  }),
+});
+```
 # Customize Component with Overrides
 ## One-time Situation
 ### Override with `className`
