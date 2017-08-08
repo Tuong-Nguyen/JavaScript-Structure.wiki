@@ -4,6 +4,11 @@ Full featured test framework:
 - Assertion
 - Mock
 
+https://facebook.github.io/jest/
+
+## Install
+`npm install --save-dev jest babel-jest`
+
 ## Test (Jasmine based)
 - `beforeEach` - `afterEach` - `beforeAll` - `afterAll`
 - `describe`: group of test
