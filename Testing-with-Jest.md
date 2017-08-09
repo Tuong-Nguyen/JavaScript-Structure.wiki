@@ -67,3 +67,26 @@ There are some options of tests to be run:
 - Run all tests.
 - Run tests which are affected by the changes.
 - Run selected tests (Pattern).
+
+## Issues
+### webpack import css, images:
+* Description:
+With webpack, we can import css file and image file. However, jest cannot run with them.
+* Solution:
+Configure jest to use mock files for css files or image files:
+
+```json
+"jest": {
+    "moduleNameMapper": {
+      "\\.(css|less)$": "<rootDir>/__mocks__/styleMock.js"
+    }
+  }
+```
+
+Add `styleMock.js`:
+
+```javascript
+export default {};
+```
+
+
