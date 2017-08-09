@@ -4,6 +4,7 @@
 - [Call Restful API with Axios](Call-API-with-Axios)
 - [React](React)
 - [React Material-UI](React-Material-UI)
+- [Animation - react-motion](React-Motion)
 - [Redux](Redux)
 - [React-Redux](React-Redux)
 - [React State vs Redux State](React-State-vs-Redux-State)
