@@ -55,3 +55,6 @@ Use common configurations with `presets`
 ```
 * `style={{h: spring(200)}}`: `h` is **interpolated** to `200`, if `style={{h: 200}}`, `h` is **jumped** to `200`
 * `style={{width: h}}`: at a certain time `interpolatedStyle` is `{h: 121.2}` that will be applied to `width` attribute of the `div`
+# Example Code
+* https://github.com/Tuong-Nguyen/JavaScript-Structure/tree/lnthao_storybook_reactmotion/ReactReduxStarter
+* Run storybook and checkout
