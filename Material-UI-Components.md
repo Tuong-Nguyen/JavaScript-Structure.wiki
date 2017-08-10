@@ -34,7 +34,6 @@ To use material-ui icons you need install material-ui-icon package:
 ### Typography
 ### Drawer
 ### Menu
-### Grid
 ### Dialog
 ### Progress
 
