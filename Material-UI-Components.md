@@ -30,9 +30,13 @@ To use material-ui icons you need install material-ui-icon package:
 * Checkbox
 * Radio
 * Switcher
+### Paper
 ### Typography
 ### Drawer
 ### Menu
 ### Grid
+### Dialog
+### Progress
+
 
 
