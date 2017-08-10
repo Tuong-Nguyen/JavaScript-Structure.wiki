@@ -45,6 +45,19 @@ return axios.post('http://example.com/users', {id: "abc", name: "AAA"} )
       });
 ```
 
+Requests that do not map to a mock handler are rejected with a HTTP 404 response.
+Example:
+```javascript
+mock..onPost('http://example.com/users', {id: "abc", name: "AAA"})
+    .reply(201)
+
+//Call mock request
+return axios.post('http://example.com/users', {id: "abc", name: "BBB"} )
+      .catch(error => {
+        expect(error.response.status).toBe(404);
+      });
+```
+
 ### Mocking request error
 ```javascript
 //Mock a network error
