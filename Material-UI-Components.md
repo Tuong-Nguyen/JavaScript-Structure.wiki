@@ -9,6 +9,7 @@ To use material-ui icons you need install material-ui-icon package:
 * Flat
 * Floating
 * Icon
+* Link
 ### TextField:
 * Text
 * Password
