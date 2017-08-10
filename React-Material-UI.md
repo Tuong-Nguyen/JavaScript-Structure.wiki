@@ -131,4 +131,4 @@ function ComponentWithTheme(props) {
   // ...
 }
 ```
-* [Color pallete](https://material-ui-1dab0.firebaseapp.com/style/color)
+* [Color palette](https://material-ui-1dab0.firebaseapp.com/style/color)
