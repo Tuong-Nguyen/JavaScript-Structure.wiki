@@ -5,6 +5,7 @@ To use material-ui icons you need install material-ui-icon package:
 `npm install -S material-ui-icons`.
 # Material-ui components:
 ### Button
+> The `Button` component support to creat a button with types: raised, flat, floating, icon, link...
 * Raised
 ```javascript
     <Button raised color="primary">
@@ -36,10 +37,16 @@ To use material-ui icons you need install material-ui-icon package:
     </Button>
 ```
 ### TextField:
-* Text
+> Material-Ui provide 2 components to create an input text: `TextField` and `Input`
+> 
+* Normal textfield
 ```javascript
-<TextField id="txtID" margin="normal" />
+<TextField id="txtID"/>
+// TextField with label
+<TextField id="txtID" label="ID" margin="normal"/>
+// TextField with label and helper text
 <TextField id="txtID" label="ID" margin="normal" helperText="The id will be used to login" />
+//Disable TextField
 <TextField id="txtID" disabled label="ID" margin="normal"/>
 ```
 * Password
@@ -48,6 +55,8 @@ To use material-ui icons you need install material-ui-icon package:
 ```
 * Multiline
 ```javascript
+//`multiline` property is enable muntiline.
+//with muntiline Textfield you can specify rows or maxrows to input.
    <TextField id="txtMultiline" label="Multiline" margin="normal" multiline defaultValue={`line1`+`\n`+`line2`}
      InputLabelProps={{
        shrink: true
@@ -77,6 +86,8 @@ To use material-ui icons you need install material-ui-icon package:
     }}/>
 ```
 ### Table:
+> `Table` component provide a table with children components as: `TableHead`, `TableBody`,`TableRow`,`TableCell`
+> `TableSortLabel` is special component that will change the table title to button which support to data sort.
 * Normal table
 ```javascript
         <Table>
@@ -179,7 +190,9 @@ sortAge(){
           <TableHead>
             <TableRow>
               <TableCell>
-                Name
+                <TableSortLabel active={true} direction={this.state.direct} onClick={this.sortName}>
+                  Name
+                </TableSortLabel>
               </TableCell>
               <TableCell>
                 <IconButton onClick={this.sortAge}>
@@ -266,6 +279,7 @@ sortAge(){
 ### Selection:
 * Checkbox
 ```javascript
+     <Checkbox value="1"/>
       <FormGroup>
         <FormControlLabel control={<Checkbox value="1"/>} label="CheckA"/>
         <FormControlLabel control={<Checkbox value="2"/>} label="CheckB" />
@@ -355,6 +369,9 @@ sortAge(){
       </div>
 ```
 ### Dialog
+> Dialogs inform users about a specific task and may contain critical information, require decisions, or involve multiple tasks.
+
+>Dialogs contain text and UI controls. They retain focus until dismissed or a required action has been taken. Use dialogs sparingly because they are interruptive.
 ```javascript
       <div>
         <Button onClick={this.handleRequestOpen}>Open Dialog</Button>
@@ -385,6 +402,67 @@ sortAge(){
       <CircularProgress color='accent' />
       <LinearProgress  />
 ```
+###Badge
+> Badge generates a small badge to the top-right of its child(ren).
+>> `<CardContent>` which store main content;
+>> `<CardActions>` where you can add action buttons.
+>> `<CardMedia>` which store media contents (images...)
+```javascript
+      <Badge className={classes.badge} badgeContent={4} color="primary">
+        <MailIcon />
+      </Badge>
+      <Badge className={classes.badge} badgeContent={10} color="accent">
+        <NotificationIcon/>
+      </Badge>
+```
+###Cards
+> `Card` component is a sheet of material that serves as an entry point to more detailed information.
+> Card's childs: 
+>> `<CardHeader>`: in CarHeader you can set `avata`, `title`, `subheader` for the card header
+```javascript
+       <Card className={classes.card}>
+          <CardHeader
+            avatar={
+              <Avatar aria-label="Recipe" className={classes.avatar}>
+                R
+              </Avatar>
+            }
+            title="Nature"
+            subheader="September 14, 2016"
+          />
+        <CardMedia>
+          <img src={reptileImage} alt="Contemplative Reptile" />
+        </CardMedia>
+        <CardContent>
+          <Typography type="headline" component="h2">
+            Lizard
+          </Typography>
+          <Typography component="p">
+            Lizards are a widespread group of squamate reptiles, with over 6,000 species, ranging
+            across all continents except Antarctica
+          </Typography>
+        </CardContent>
+        <CardActions>
+          <Button dense color="primary">
+            Share
+          </Button>
+          <Button dense color="primary">
+            Learn More
+          </Button>
+        </CardActions>
+       />
+```
+### Chip
+> `Chip` component provide an space to store a small content. You can set `avata`, `label`(text content). And you can set an delete(close) chip event `onRequestDelete`
+```javascript
+      <Chip
+        avatar={<Avatar src={uxecoImage} />}
+        label="Deletable Chip"
+        onRequestDelete={handleRequestDelete}
+        className={classes.chip}
+      />
+``
+### 
 * To see more about material-ui components api you can go to [here](https://material-ui-1dab0.firebaseapp.com/component-api/)
 
 
