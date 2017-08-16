@@ -6,7 +6,7 @@ npm install recompose --save
 # Common HOCs and utilities
 * **`compose(HOCs)`: Use to compose *multiple* higher-order components into a *single* higher-order component**
 * **[`withState()`](#withstate): Help the react component stays dumb but has ability to use `state`**
-* **[`withHandlers()`](#withHandlers): Avoids create new handler on every render.**
+* **[`withHandlers()`](#withhandlers): Avoids create new handler on every render.**
 * **[`lifecycle()`](#lifecycle): Access to component lifecycle methods**
 
 ## `withState()`
@@ -76,7 +76,7 @@ const Counter = addCounting(({ counter, increment, decrement, reset }) =>
   </div>
 );
 ```
-## `lifecyle()`
+## `lifecycle()`
 ```jsx
 lifecycle(
   spec: Object,
