@@ -4,9 +4,11 @@
 npm install recompose --save
 ```
 # Common HOCs and utilities
-* **`withState()`: Help the react component stays dumb but has ability to use `state`**
-* **`withHandlers()`: Avoids create new handler on every render.**
 * **`compose(HOCs)`: Use to compose *multiple* higher-order components into a *single* higher-order component**
+* **[`withState()`](#withstate): Help the react component stays dumb but has ability to use `state`**
+* **[`withHandlers()`](#withHandlers): Avoids create new handler on every render.**
+* **[`lifecycle()`](#lifecycle): Access to component lifecycle methods**
+
 ## `withState()`
 ```jsx
 withState(
@@ -73,4 +75,23 @@ const Counter = addCounting(({ counter, increment, decrement, reset }) =>
     <button onClick={reset}>Reset</button>
   </div>
 );
+```
+## `lifecyle()`
+```jsx
+lifecycle(
+  spec: Object,
+): HigherOrderComponent
+```
+* Supports entire `Component` API, except `render()` (overridden if specified)
+* Using `setState` to make state changes that will be propagated to the wrapped component as **props**.
+### Example
+```jsx
+lifecycle({
+  componentDidMount() {
+    const { checkIfAuthed } = this.props;
+    // Do they have an active session? ("Remember me")
+    checkIfAuthed();
+ },
+ //...
+})
 ```
