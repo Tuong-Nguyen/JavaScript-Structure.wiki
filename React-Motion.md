@@ -59,7 +59,8 @@ Use common configurations with `presets`
 Animates a collection of items where the values of an item depends on previous one.
 #### Syntax
 ```jsx
-<StaggeredMotion defaultStyles={[{PlainStyle}, {PlainStyle},...]} styles={(previousInterpolatedStyles) => { return Styles[];}>
+<StaggeredMotion defaultStyles={[{PlainStyle}, {PlainStyle},...]} 
+                 styles={(previousInterpolatedStyles) => { return Styles[];}}>
  {children}
 </StaggeredMotion>
 ```
