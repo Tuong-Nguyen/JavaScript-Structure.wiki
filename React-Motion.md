@@ -55,6 +55,36 @@ Use common configurations with `presets`
 ```
 * `style={{h: spring(200)}}`: `h` is **interpolated** to `200`, if `style={{h: 200}}`, `h` is **jumped** to `200`
 * `style={{width: h}}`: at a certain time `interpolatedStyle` is `{h: 121.2}` that will be applied to `width` attribute of the `div`
+### `<StaggeredMotion />`
+Animates a collection of items where the values of an item depends on previous one.
+#### Syntax
+```jsx
+<StaggeredMotion defaultStyles={[{PlainStyle}, {PlainStyle},...]} styles={(previousInterpolatedStyles) => { return Styles[];}>
+ {children}
+</StaggeredMotion>
+```
+* `defaultStyles`: optional, similar to `Motion`'s `defaultStyle` but an array of them.
+* `styles(previousInterpolatedStyles => { return Styles[]})`
+   * `previousInterpolatedStyles`: previous interpolating (array) styles. It's `undefined` at first render if `defaultStyles` was not defined.
+* `children(interpolatedStyles)`: similar to `Motion`'s `children` but argument is an array of `interpolatedStyle`.
+#### Sample
+```jsx
+<StaggeredMotion
+  defaultStyles={[{h: 0}, {h: 0}, {h: 0}]}
+  styles={prevInterpolatedStyles => prevInterpolatedStyles.map((_, i) => {
+    return i === 0
+      ? {h: spring(100)}
+      : {h: spring(prevInterpolatedStyles[i - 1].h)}
+  })}>
+  {interpolatingStyles =>
+    <div>
+      {interpolatingStyles.map((style, i) =>
+        <div key={i} style={{border: '1px solid', height: style.h}} />)
+      }
+    </div>
+  }
+</StaggeredMotion>
+```
 # Example Code
 * https://github.com/Tuong-Nguyen/JavaScript-Structure/tree/lnthao_storybook_reactmotion/ReactReduxStarter
-* Run storybook and checkout
+* Run storybook and checkout Donut and StaggeredCard item
