@@ -9,6 +9,7 @@ npm install recompose --save
 * **[`withState()`](#withstate): Help the react component stays dumb but has ability to use `state`**
 * **[`withHandlers()`](#withhandlers): Avoids create new handler on every render.**
 * **[`lifecycle()`](#lifecycle): Access to component lifecycle methods**
+* [Read more](https://github.com/acdlite/recompose/blob/master/docs/API.md#toc)
 
 ## `mapProps()`
 ```jsx
