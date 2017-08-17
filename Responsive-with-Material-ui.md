@@ -55,7 +55,7 @@ With container grid you can add grid item as child, set display style, spacing b
   )}
 </Grid>
 ```
-* `align` define the align of child items. Union: 'flex-start', 'center', 'flex-end', 'stretch', 'baseline'. Default value is `stretch`
+* `align` define the align of child items. Union: `'flex-start', 'center', 'flex-end', 'stretch', 'baseline'`. Default value is `stretch`
 * if direction is `row` or `row-reverse` the `align` will align items by vertical and horizontal for direction is `column` or `column-reverse`.
 
 ```javascript
@@ -67,7 +67,7 @@ With container grid you can add grid item as child, set display style, spacing b
   )}
 </Grid>
 ```
-* `justify` define the align of child items. Union: 'flex-start', 'center', 'flex-end', 'space-between', 'space-around'. Default value is 'flex-start'.
+* `justify` define the align of child items. Union: `'flex-start', 'center', 'flex-end', 'space-between', 'space-around'`. Default value is 'flex-start'.
 *if direction is `row` or `row-reverse` the `justify` will align items by horizontal and vertical for direction is `column` or `column-reverse`.
 
 ```javascript
