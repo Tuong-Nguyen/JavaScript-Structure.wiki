@@ -10,6 +10,7 @@ md, medium: 960dp
 lg, large: 1280dp
 xl, xlarge: 1920dp
 ```
+![](https://storage.googleapis.com/material-design/publish/material_v_11/assets/0B8olV15J7abPSGFxemFiQVRtb1k/layout_adaptive_breakpoints_01.png)
 # Grid
 * Material design’s responsive UI is based on a 12-column grid layout. This grid creates visual consistency between layouts while allowing flexibility across a wide variety of designs.
 * Grid component have some arguments: 
@@ -93,22 +94,19 @@ the `xsDown` is hiddenProps which will be described at the Hidden component.
       </Grid>
 ```
 # Hidden
-`Hidden` component will define an element which will be hidden or display at an breakpoint.
+`Hidden` component will define an component which will be hidden or display at an breakpoint range.
 * The hidden props is boolean params which is a plus of breakpoint key and "Up" or "Down" key (mdDown, mdUp)
-> Up: the element will be display at the start of breapoints
->> mdUp: the md start at 960dp
-> Down: the element will be display at the end of breapoints
->> mdDown: the md end at 1279dp (1280 is start of lg)
+> Up: the component will be display at the maximum of previous breapoint range and hidden at the breapoint.
+```javascipt
+// component will be show at 1279dp and hidden at 1280dp.
+<Hidden mdUp>
+...
+</Hidden>
 ```
-xsUp: boolean enable at 0dp
-smUp: boolean enable at 360dp
-mdUp: boolean enable at 600dp
-lgUp: boolean enable at 960dp
-xlUp: boolean enable at 1280dp
-
-xsDown: boolean enable at 359dp
-smDown: boolean enable at 599dp
-mdDown: boolean enable at 959dp
-lgDown: boolean enable at 1919dp
-xlDown:...
+> Down: the component will be hidden at the maximum of breapoint range and display at the next breapoint.
+```javascipt
+// component will be hiden at 1279dp and hidden at 1280dp.
+<Hidden mdUp>
+...
+</Hidden>
 ```
