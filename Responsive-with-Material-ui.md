@@ -102,6 +102,7 @@ With container grid you can add grid item as child, set display style, spacing b
 * The hidden props is boolean params which is a plus of breakpoint key and "Up" or "Down" key (mdDown, mdUp)
 > Up: the component will be display at maximum of smaller breapoint range and hidden at minimum of breapoint range.
 ```javascipt
+// md minimum breakpoint: 960dp
 // component will be show at 959dp and hidden at 960dp.
 <Hidden mdUp>
 ...
@@ -109,6 +110,7 @@ With container grid you can add grid item as child, set display style, spacing b
 ```
 > Down: the component will be hidden at maximum of breapoint range and display at minimum of bigger breapoint range.
 ```javascipt
+// md maximum breapoint:1279 
 // component will be hiden at 1279dp and show at 1280dp.
 <Hidden mdUp>
 ...
