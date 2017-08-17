@@ -81,7 +81,7 @@ With container grid you can add grid item as child, set display style, spacing b
 ```
 ### Item grid
 * Material-Ui defined 2 style of grid item: `full-width` and `centered`.
-** `full-with` grid row is an grid which is defines with more then 1 breakpoint
+> * `full-with` grid row is an grid which is defines with more then 1 breakpoint
 ```javascript
      <Grid item xs={12} sm={6} lg={3}>
         <div style={{backgroundColor: "#ff3a45"}} >
@@ -89,7 +89,7 @@ With container grid you can add grid item as child, set display style, spacing b
         </div>
       </Grid>
 ```
-** `centered` grid row is an grid which is defines with only 1 breakpoint
+> * `centered` grid row is an grid which is defines with only 1 breakpoint
 ```javascript
      <Grid item xs={12}>
         <div style={{backgroundColor: "#ff3a45"}} >
