@@ -5,10 +5,36 @@ npm install recompose --save
 ```
 # Common HOCs and utilities
 * **`compose(HOCs)`: Use to compose *multiple* higher-order components into a *single* higher-order component**
+* **[`mapProps()`](#mapprops): Maps the current props and return "derived" props to base component**
 * **[`withState()`](#withstate): Help the react component stays dumb but has ability to use `state`**
 * **[`withHandlers()`](#withhandlers): Avoids create new handler on every render.**
 * **[`lifecycle()`](#lifecycle): Access to component lifecycle methods**
 
+## `mapProps()`
+```jsx
+mapProps(
+  propsMapper: (ownerProps: Object) => Object,
+): HigherOrderComponent
+```
+### Example
+```jsx
+compose(
+  withRouter,
+  graphql(...),
+  mapProps(({ data, ...rest }) => {
+    const jobs = get(data, 'jobsByEmployerId.jobs');
+    const total = get(data, 'jobsByEmployerId.total');
+   
+    return {
+      ready: !data.loading,
+      listData: jobs,
+      pageCount: Math.ceil(total / 20),
+      ...rest,
+    };
+  })
+)
+```
+* `mapProps()` receives `data` from `graphql` HOC and populate the new props `listData` from data's `jobsByEmployerId.jobs`, `pageCount` from data's `jobByEmployerId.total` and keep the rest of `props` to base component
 ## `withState()`
 ```jsx
 withState(
