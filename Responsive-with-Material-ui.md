@@ -1,4 +1,4 @@
-#Breakpoints
+# Breakpoints
 
 * For optimal user experience, material design interfaces need to be able to adapt their layout at various breakpoints. Material-UI uses a simplified implementation of the orignal specification.
 
@@ -10,7 +10,7 @@ md, medium: 960dp
 lg, large: 1280dp
 xl, xlarge: 1920dp
 ```
-#Grid
+# Grid
 * Material design’s responsive UI is based on a 12-column grid layout. This grid creates visual consistency between layouts while allowing flexibility across a wide variety of designs.
 * Grid component have some arguments: 
 > `container` is an boolean argument which specify an container grid(same div container).
