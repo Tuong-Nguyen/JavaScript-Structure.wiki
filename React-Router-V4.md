@@ -23,7 +23,9 @@ import {
     NavLink} from 'react-router-dom';
 ```
 
-### Basic Routes Example
+### Examples
+
+- ### Basic Routing
 
 ```javascript
 const Home = () => <h1>Home</h1>
@@ -48,7 +50,7 @@ const App = () => (
     <Router>
         <div>
             <Links />
-            <Route path="/" component={Home} />
+            <Route exact path="/" component={Home} />
             <Route path="/about" component={About} />
             <Route path="/contact" render={() => <h1>Contact</h1>} />
             <Route path="/content" children={() => <h1>Content</h1>} />
@@ -60,9 +62,9 @@ ReactDOM.render(<App />, document.getElementById('root'));
 
 ```
 
-**The example above uses essential components for routing:**
+**The example above uses essential components for routing as following:**
 
-`<Link> `: help to navigate between pages.
+`<Link> `: help to navigate between routes.
 
 `<Router> `as `<BrowserRouter> `(for browser based projects): keeps track of the current location to keep UI in sync with the URL.
 
@@ -88,6 +90,92 @@ The `props` of About component in the example above will includes these objects.
 
 URL: `http://localhost:3000/about`
 
-Location's pathname: `/about`
+Location's pathname or `location.pathname` : `/about`
 
 Route with path `/about` will render `About` component.
+
+ - ### Setting `exact `and `strict `for `<Route>`
+
+**exact: bool**
+
+When true, will only match if the `location.pathname` matches the route's path exactly.
+
+```javascript
+<Route exact path="/about" component={About} />
+```
+Setting `exact` as above means it is true.
+
+| location.pathname | route's path   | exact | matches |
+| ----------------- |:--------------:| -----:| -------:|
+| /about            | /about         | true  |   yes   |
+| /about/           | /about         | true  |   yes   |
+| /about/abc        | /about         | true  |   no    |
+| /about/abc        | /about         | false |   yes   |
+
+
+```javascript
+<Route exact path="/" component={Home} />
+<Route path="/about" component={About} />
+```
+
+With the URL's pathname: `/about`
+ - The exact is false, both Home and About components will be rendered.
+ - The exact is true, About components will only be rendered.
+
+**strict: bool**
+
+When `true`, a path that has a trailing slash will only match a `location.pathname` with a trailing slash
+
+```javascript
+<Route strict path="/about/" component={About} />
+```
+| location.pathname | route's path   | strict | matches |
+| ----------------- |:--------------:| ------:| -------:|
+| /about            | /about/        | true   |   no    |
+| /about/           | /about/        | true   |   yes   |
+| /about/abc        | /about         | true   |   yes   |
+
+
+* Setting both `strict` and `exact` are true to enforce that a `location.pathname` has no trailing slash.
+
+```javascript
+<Route exact strict path="/about" component={About} />
+```
+| location.pathname | route's path   | matches |
+| ----------------- |:--------------:| -------:|
+| /about            | /about         | yes     |
+| /about/           | /about         | no      |
+| /about/abc        | /about         | no      |
+
+
+ - ### Catch All Routes
+A `<Route> that doesn't define a path will matches with any URL's pathname.
+
+```javascript
+<Route exact path="/" render={() => <h1>Home</h1>} />
+<Route path="/about" render={() => <h1>About</h1>} />
+<Route render={() => <h1>Page not found</h1>} />
+```
+As example above, the `<Route> that has 'Page not found' content will always be rendered.
+
+| location.pathname | matched routes | render                          |
+| ----------------- |:--------------:|:-------------------------------:|
+| /                 | 1, 3           | Home and Page not found         |
+| /about            | 2, 3           | About and Page not found        |
+| /abc              | 3              | Page not found                  |
+
+Using `<Switch>` component to only render the first matched route.
+
+```javascript
+<Switch>
+    <Route exact path="/" render={() => <h1>Home</h1>} />
+    <Route path="/about" render={() => <h1>About</h1>} />
+    <Route render={() => <h1>Page not found</h1>} />
+</Switch>
+```
+
+| location.pathname | matched routes | render                          |
+| ----------------- |:--------------:|:-------------------------------:|
+| /                 | 1              | Home                            |
+| /about            | 2              | About                           |
+| /abc              | 3              | Page not found                  |
