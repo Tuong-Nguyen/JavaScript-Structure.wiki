@@ -189,7 +189,8 @@ Using `<Switch>` component to only render the first matched route.
         <NavLink activeStyle={{color: 'green'}} to="/about">About</NavLink>
         <NavLink activeClassName="gold"
                  isActive={activeFunc}
-                 to="/contact">Contact</NavLink>
+                 to="/contact/:id">Contact</NavLink>
+        <NavLink to="/contact/100">ID Link</NavLink>
 </nav>
 ```
 
@@ -233,3 +234,4 @@ const activeFunc= (match, location) => {
   return !isNaN(eventID) && eventID % 2 === 1
 }
 ```
+when any `<NavLink>` is active, the function above will be executed to check whether the '<NavLink>` that is set this function is active.
