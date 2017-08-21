@@ -149,7 +149,7 @@ When `true`, a path that has a trailing slash will only match a `location.pathna
 
 
  - ### Catch All Routes
-A `<Route> that doesn't define a path will matches with any URL's pathname.
+A `<Route>` that doesn't define a path will matches with any URL's pathname.
 
 ```javascript
 <Route exact path="/" render={() => <h1>Home</h1>} />
@@ -179,3 +179,57 @@ Using `<Switch>` component to only render the first matched route.
 | /                 | 1              | Home                            |
 | /about            | 2              | About                           |
 | /abc              | 3              | Page not found                  |
+
+ - ### NavLink
+`<NavLink>` is similar to `<Link>` but allow to set styling attribute to the `<NavLink>` element activated or matches with current URL.
+
+```javascript
+<nav>
+        <NavLink exact activeClassName="active" to="/">Home</NavLink>
+        <NavLink activeStyle={{color: 'green'}} to="/about">About</NavLink>
+        <NavLink activeClassName="gold"
+                 isActive={activeFunc}
+                 to="/contact">Contact</NavLink>
+</nav>
+```
+
+CSS file
+
+```css
+
+a {
+  margin: 5px;
+}
+
+a, a:visited{
+  color: blue;
+}
+
+a.active {
+  color: red;
+}
+
+a.gold {
+  color: gold;
+}
+```
+
+There are two way to set styling attribute for `<NavLink>:
+ - activeClassName: class
+ - activeStyle: styling object
+
+By default, when a `<NavLink>` is active, the class `active` is apply automatically.
+We don't need declare `activeClassName="active"` as example above.
+Declaring `activeClassName="anotherClass"` if we would like to apply another class as the third `<NavLink>`.
+
+Add a function to `<NavLink>` to add extra logic for determining whether the link is active by `isActive` props.
+```javascript
+const activeFunc= (match, location) => {
+    if (!match) {
+    return false;
+  }
+  //check id param from URL's pathname
+  const ID = parseInt(match.params.id)
+  return !isNaN(eventID) && eventID % 2 === 1
+}
+```
