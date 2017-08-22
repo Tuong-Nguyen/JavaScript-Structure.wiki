@@ -307,7 +307,7 @@ As example above, a confirmation box will show to user when having a dirty form 
 `When`: `bool` - a condition to render `<Prompt>`.
 `message`: `string` or `func` - a string or function returns a string to show a prompt to user.
 
- - Query parameter
+ - ### Query parameter
 
 Add query parameters within URL's pathname by the following two ways:
 
@@ -342,7 +342,7 @@ const QueryParametersApp = (props) => (
 )
 ```
 
- - URL parameters
+ - ### URL parameters
 
 Define route's path to matches with URL parameters as following:
 
