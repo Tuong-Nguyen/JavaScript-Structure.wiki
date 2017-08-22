@@ -149,7 +149,7 @@ When `true`, a path that has a trailing slash will only match a `location.pathna
 
 
  - ### Catch All Routes
-A `<Route>` that doesn't define a path will matches with any URL's pathname.
+A `<Route>` that doesn't define a path or uses children method to render will matches with any URL's pathname.
 
 ```javascript
 <Route exact path="/" render={() => <h1>Home</h1>} />
@@ -235,3 +235,137 @@ const activeFunc= (match, location) => {
 }
 ```
 when any `<NavLink>` is active, the function above will be executed to check whether the '<NavLink>` that is set this function is active.
+
+ - ### Nested Routes
+
+Creating nested routes by define child routes within the component of parent route.
+
+```javascript
+const Home = () => (<h1>Home</h1>)
+
+const Menu = (props) => {
+    return (
+        <div>
+            <h1>Menu</h1>
+            <Link to="/menu/food">Food</Link>
+            <Link to="/menu/drink">Drinks</Link>
+            <Link to="/menu/sides">Sides</Link>
+            <Route path={`${props.match.url}/:section`}
+                   render={({match}) => <h2>{match.params.section}</h2>}/>
+        </div>)
+
+}
+
+const NestedRoutesApp = (props) => (
+    <Router>
+        <div>
+            <Link to="/">Home</Link>
+            <Link to="/menu">Menu</Link>
+            <Route exact path="/" component={Home} />
+            <Route path="/menu" component={Menu} />
+        </div>
+    </Router>
+)
+``` 
+Using `props.match.url` to get matched URL's pathname of the parent route to make a relative URL.
+
+ - ### Intercepting routes change
+Using `<Prompt>' to prompt user before navigating away from a page.
+
+```javascript
+const Home = () => (<h1>Home</h1>)
+class Form extends React.Component {
+    state = {dirty: false}
+    setDirty = () => this.setState({dirty: true})
+    render(){
+        return (
+            <div>
+                <h1>Form</h1>
+                <input type="text" onInput={this.setDirty}/>
+                <Prompt
+                    when={this.state.dirty}
+                    message="Data will be lost"
+                />
+            </div>
+        )
+    }
+}
+const PromptApp = () => (
+    <Router>
+        <div>
+            <Link to="/">Home</Link>
+            <Link to="/form">Form</Link>
+            <Route exact path="/" component={Home} />
+            <Route path="/form" component={Form} />
+        </div>
+    </Router>
+)
+```
+As example above, a confirmation box will show to user when having a dirty form and then navigating away `Form` page.
+
+`<Prompt>` has two the following props:
+`When`: `bool` - a condition to render `<Prompt>`.
+`message`: `string` or `func` - a string or function returns a string to show a prompt to user.
+
+ - Query parameter
+
+Add query parameters within URL's pathname by the following two ways:
+
+ - Inline
+
+```javascript
+<Link to="/?id=123&name=abc">to='/?id=123&name=abc'</Link>
+```
+ - Location object
+
+```javascript
+<Link to={{pathname: '/', search: 'id=456&name=def'}}>to={location}</Link>
+```
+
+Get the value of query parametes by using `URLSearchParams()` class.
+
+```javascript
+const QueryParametersApp = (props) => (
+    <Router>
+        <div>
+            <Links />
+            <Route path="/" render={({match, location}) => (
+                <div>
+                    <p>{new URLSearchParams(location.search).get('id')}</p>
+                    <p>{new URLSearchParams(location.search).get('name')}</p>
+                </div>
+            )} />
+        </div>
+    </Router>
+)
+```
+
+ - URL parameters
+
+Define route's path to matches with URL parameters as following:
+
+ - Optional
+
+```javascript
+<Route path="/:page?/:subpage?" render={({match}) => (
+                        <h1>
+                            PAGE: {match.params.page || 'Home' }<br />
+                            SUBPAGE: {match.params.subpage}<br />
+                        </h1>
+                    )} />
+```
+The URL parameters is optional.
+
+ - Required
+
+```javascript
+<Route path="/:page/:subpage" render={({match}) => (
+                        <h1>
+                            PAGE: {match.params.page || 'Home' }<br />
+                            SUBPAGE: {match.params.subpage}<br />
+                        </h1>
+                    )} />
+```
+The route will not match with URL's pathname that doesn't have two parameters as above.
+
+ - ### Regex routes
