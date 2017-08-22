@@ -216,14 +216,18 @@ a.gold {
 ```
 
 There are two way to set styling attribute for `<NavLink>:
+
  - activeClassName: class
  - activeStyle: styling object
 
 By default, when a `<NavLink>` is active, the class `active` is apply automatically.
+
 We don't need declare `activeClassName="active"` as example above.
+
 Declaring `activeClassName="anotherClass"` if we would like to apply another class as the third `<NavLink>`.
 
 Add a function to `<NavLink>` to add extra logic for determining whether the link is active by `isActive` props.
+
 ```javascript
 const activeFunc= (match, location) => {
     if (!match) {
@@ -270,6 +274,7 @@ const NestedRoutesApp = (props) => (
 Using `props.match.url` to get matched URL's pathname of the parent route to make a relative URL.
 
  - ### Intercepting routes change
+
 Using `<Prompt>' to prompt user before navigating away from a page.
 
 ```javascript
@@ -304,7 +309,9 @@ const PromptApp = () => (
 As example above, a confirmation box will show to user when having a dirty form and then navigating away `Form` page.
 
 `<Prompt>` has two the following props:
+
 `When`: `bool` - a condition to render `<Prompt>`.
+
 `message`: `string` or `func` - a string or function returns a string to show a prompt to user.
 
  - ### Query parameter
@@ -369,6 +376,7 @@ The URL parameters is optional when it ends with question mark.
                         </h1>
                     )} />
 ```
+
 The route will not match with URL's pathname that doesn't have two parameters as above.
 
  - ### Regex routes
@@ -407,5 +415,11 @@ The URL parameters will matches with the regex in parenthesis and get it's value
 
  -  ### Redirect Route
 
+Redirect a route to another router by using `<Redirect>` component in render method:
 
-
+```javascript
+<Route path="/old/:str" render={({match}) => (
+                <Redirect to={`/new/${match.params.str}`}/>
+            )} />
+```
+Also, using `<Redirect>` within `<Switch>` to redirect a Link that doesn't have a matched routes
