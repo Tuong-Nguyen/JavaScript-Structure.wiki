@@ -180,7 +180,7 @@ Using `<Switch>` component to only render the first matched route.
 | /about            | 2              | About                           |
 | /abc              | 3              | Page not found                  |
 
- - ### NavLink
+ - ### Setting style for Link using NavLink
 `<NavLink>` is similar to `<Link>` but allow to set styling attribute to the `<NavLink>` element activated or matches with current URL.
 
 ```javascript
@@ -316,6 +316,8 @@ Add query parameters within URL's pathname by the following two ways:
 ```javascript
 <Link to="/?id=123&name=abc">to='/?id=123&name=abc'</Link>
 ```
+Parameters string will start with question mark.
+
  - Location object
 
 ```javascript
@@ -354,7 +356,8 @@ Define route's path to matches with URL parameters as following:
                         </h1>
                     )} />
 ```
-The URL parameters is optional.
+A parameter will start with a colon and end up with a slash.
+The URL parameters is optional when it ends with question mark.
 
  - Required
 
@@ -369,3 +372,40 @@ The URL parameters is optional.
 The route will not match with URL's pathname that doesn't have two parameters as above.
 
  - ### Regex routes
+
+We could define a route with the path is regular expression.
+
+```javascript
+
+const Links = () => (
+    <nav>
+        <Link to="/">/</Link>
+        <Link to="/17-08-2017/.html">/17-08-2017/.html</Link>
+        <Link to="/1-1-2017/.html">/1-1-2017/.html</Link>
+    </nav>
+)
+
+const regexPath = "/:a(\d{2}-\d\{2}-\d{4})/:b(\.[a-z]+)"
+
+const RegexRouteApp = (props) => (
+    <Router>
+        <div>
+            <Links />
+            <h2>Route path: {regexPath}</h2>
+            <Route path="/:a(\d{2}-\d{2}-\d{4})/:b(\.[a-z]+)" render={({match}) => (
+                <h1>
+                    ParamA: {match.params.a}<br />
+                    ParamB: {match.params.b}<br />
+                </h1>
+            )} />
+        </div>
+    </Router>
+)
+
+```
+The URL parameters will matches with the regex in parenthesis and get it's value by the name of param is front of.
+
+ -  ### Redirect Route
+
+
+
