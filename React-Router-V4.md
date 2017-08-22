@@ -415,11 +415,49 @@ The URL parameters will matches with the regex in parenthesis and get it's value
 
  -  ### Redirect Route
 
-Redirect a route to another router by using `<Redirect>` component in render method:
+A route redirects to another route:
 
 ```javascript
+<Route path="/new/:str"
+                   render={({match}) => (<h1>New: {match.params.str}</h1>)} />
 <Route path="/old/:str" render={({match}) => (
                 <Redirect to={`/new/${match.params.str}`}/>
             )} />
 ```
-Also, using `<Redirect>` within `<Switch>` to redirect a Link that doesn't have a matched routes
+
+Redirect a link that isn't defined route to another route.
+
+```javascript
+
+const Links = () =>
+    <nav>
+        <Link to="/">Home</Link>
+        <Link to="/old">/old : this link is not defined route</Link>
+        <Link to="/new">New</Link>
+    </nav>
+
+const RedirectSwitchApp = () => (
+    <Router>
+        <div>
+            <Links />
+            <Switch>
+                <Route exact path="/" render={() => (<h1>Home</h1>)} />
+                <Route path="/new" render={() => (<h1>New</h1>)} />
+                <Redirect from="/old"  to="/new" />
+            </Switch>
+        </div>
+    </Router>
+)
+```
+
+We could remove `from` props from `<Redirect>` to redirect all links that aren't defined routes as following:
+
+```javascript
+<Switch>
+     <Route exact path="/" render={() => (<h1>Home</h1>)} />
+     <Route path="/new" render={() => (<h1>New</h1>)} />
+     <Redirect to="/new" />
+</Switch>
+
+```
+`<Redirect>` should be the last element in `<Switch>`.
